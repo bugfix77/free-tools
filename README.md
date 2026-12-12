@@ -14,6 +14,9 @@
 | [pdf-tools](pdf-tools/) | PDF要合并、拆页、提取文字 | `python pdf_tools.py merge a.pdf b.pdf -o 合并.pdf` |
 | [image-compress](image-compress/) | 一堆图片太大，上传慢、占空间 | `python image_compress.py photos -q 75 --max-width 1600` |
 | [log-analyzer](log-analyzer/) | 日志太长，错误集中在哪看不出来 | `python log_analyzer.py app.log` |
+| [qr-tools](qr-tools/) | 生成二维码、WiFi码、批量出码、解析图片二维码 | `python qr_tools.py gen "https://example.com" -o site.png` |
+| [text-dedupe](text-dedupe/) | 名单/地址列表重复行多，近似重复难清理 | `python text_dedupe.py 名单.txt --similar 0.9` |
+| [folder-sync](folder-sync/) | 文件夹增量备份，只复制变化的文件 | `python folder_sync.py ./docs ./backup --dry-run` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
@@ -39,12 +42,25 @@
 
 统计级别分布、Top错误排行（自动归一化聚合）、按小时流量与错误率，输出Markdown报告。→ [详细说明](log-analyzer/README.md)
 
+### 7. qr_tools.py — 二维码生成与解析
+
+文本/网址二维码、WiFi连接码、CSV批量出码，生成零依赖（内置纯标准库编码器，已与OpenCV交叉验证）；解析图片二维码需装一个解码库。→ [详细说明](qr-tools/README.md)
+
+### 8. text_dedupe.py — 文本去重与清洗
+
+行级去重保序、相似行合并（地址差个门牌号也能合并）、空行与特殊字符清洗，输出统计报告。→ [详细说明](text-dedupe/README.md)
+
+### 9. folder_sync.py — 文件夹同步备份
+
+增量同步只复制变化文件（哈希确认不误判），冲突文件跳过并报告，可选镜像删除，带dry-run预览与同步日志。→ [详细说明](folder-sync/README.md)
+
 ## 环境要求
 
 - Python 3.8 或更高版本
 - csv_cleaner 清洗 Excel 时需要 openpyxl：`pip install openpyxl`（清洗 CSV 不需要）
 - pdf_tools 推荐 pypdf：`pip install pypdf`（不装也能用内置降级引擎）
 - image_compress 需要 Pillow：`pip install Pillow`
+- qr_tools 生成零依赖；解析图片二维码需 `pip install opencv-python-headless`（或 pyzbar + Pillow）
 - 其余全部使用 Python 标准库，零依赖
 
 每个工具目录里都有 `test_*.py`，运行 `python -m unittest` 即可验证工具本身工作正常。
