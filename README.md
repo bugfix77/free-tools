@@ -23,6 +23,9 @@
 | [invoice-tools](invoice-tools/) | 一文件夹发票自动生成台账、按月汇总、批量改规范名 | `python invoice_tools.py scan 发票文件夹` |
 | [screenshot-tools](screenshot-tools/) | 截图批量去边框、拼长图、加水印 | `python screenshot_tools.py stitch 截图文件夹 -o 长图.png` |
 | [contact-tools](contact-tools/) | 通讯录去重合并、格式统一、导出手机 vCard | `python contact_tools.py 通讯录.csv` |
+| [video-tools](video-tools/) | 看视频时长/分辨率、提取音频、批量生成转码命令 | `python video_tools.py info 录像.mp4` |
+| [web-snapshot](web-snapshot/) | 保存网页快照（HTML+文本）、批量巡检网址状态 | `python web_snapshot.py check sample_urls.txt` |
+| [data-validator](data-validator/) | CSV 数据体检：空值/重复/坏格式/离群值 + 质量分 | `python data_validator.py 订单.csv --key 订单号` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
@@ -84,6 +87,18 @@ CSV/Excel转Markdown表格（中文双宽对齐美化、自动转义），Markdo
 
 按手机号/邮箱去重合并（格式不同也认得，空字段自动补全），手机号加区号、邮箱转小写，导出可导入手机的 vCard，附整理报告。→ [详细说明](contact-tools/README.md)
 
+### 16. video_tools.py — 视频小工具
+
+查看时长/分辨率/编码（优先 ffprobe，MP4 可零依赖降级解析）、提取音频、批量生成转码脚本（5 种预设，先看再跑）。→ [详细说明](video-tools/README.md)
+
+### 17. web_snapshot.py — 网页快照与网址巡检
+
+抓取网页保存 HTML+纯文本+元信息快照；批量巡检网址清单生成报告（状态码/标题/响应时间）。只做常规抓取，用于自有网站巡检与公开页面留存。→ [详细说明](web-snapshot/README.md)
+
+### 18. data_validator.py — 数据质量校验
+
+CSV 体检：空值率、重复行、主键重复、坏邮箱/坏日期/类型混杂定位到行号、数值离群点、范围校验，输出质量分报告。→ [详细说明](data-validator/README.md)
+
 ## 环境要求
 
 - Python 3.8 或更高版本
@@ -93,6 +108,8 @@ CSV/Excel转Markdown表格（中文双宽对齐美化、自动转义），Markdo
 - qr_tools 生成零依赖；解析图片二维码需 `pip install opencv-python-headless`（或 pyzbar + Pillow）
 - excel_merger / markdown_table 读写 Excel 需 openpyxl（处理 CSV 不需要）；password_tools 纯标准库
 - screenshot_tools 需要 Pillow（同 image_compress）；invoice_tools / contact_tools 纯标准库
+- video_tools 查看 MP4 信息零依赖；提取音频与转码需要 ffmpeg（ffprobe 随 ffmpeg 提供，可读全格式）
+- web_snapshot / data_validator 纯标准库
 - 其余全部使用 Python 标准库，零依赖
 
 每个工具目录里都有 `test_*.py`，运行 `python -m unittest` 即可验证工具本身工作正常。
