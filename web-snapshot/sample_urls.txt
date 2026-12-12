@@ -1,0 +1,5 @@
+# 网址巡检清单示例：每行一个网址，# 开头为注释
+# 用法：python web_snapshot.py check sample_urls.txt
+https://example.com
+https://example.org
+https://www.python.org
