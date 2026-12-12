@@ -1,0 +1,12 @@
+2026-12-13 05:01:12 INFO service started on port 8080
+2026-12-13 05:02:03 DEBUG cache warmup done in 120ms
+2026-12-13 05:15:44 ERROR connection to 10.0.0.5:3306 failed after 3 retries
+2026-12-13 05:16:01 ERROR connection to 10.0.0.9:3306 failed after 5 retries
+2026-12-13 05:20:30 WARN disk usage at 85%
+2026-12-13 05:31:10 INFO user 10086 login ok
+2026-12-13 06:03:11 ERROR timeout waiting for user 12345 response
+2026-12-13 06:04:55 CRITICAL database unreachable: 192.168.1.10
+2026-12-13 06:30:00 INFO request handled in 42ms
+2026-12-13 06:45:20 FATAL worker crashed with code 137
+2026-12-13 07:05:00 INFO scheduled report generated
+2026-12-13 07:12:33 ERROR connection to 10.0.0.5:3306 failed after 3 retries
