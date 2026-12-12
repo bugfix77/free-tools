@@ -1,2 +1,50 @@
-# free-tools
-Free tools by 77 Studio: CSV cleaner, weekly sales report, batch rename. Fixed · Tested · Explained.
+# 77工作室 · 免费小工具合集
+
+> 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
+
+这三个工具免费开放使用，解决日常办公和电商运营里最常见的三件小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
+
+## 工具一览
+
+| 工具 | 解决什么问题 | 一句话用法 |
+|---|---|---|
+| [csv-cleaner](csv-cleaner/) | 表格数据脏：重复行、空行、日期乱、金额带符号 | `python csv_cleaner.py 文件.csv` |
+| [weekly-report](weekly-report/) | 每周手工算营收、退款率、爆品太费时 | `python weekly_report.py 销售数据.csv` |
+| [batch-rename](batch-rename/) | 一堆文件命名混乱，手动改到崩溃 | `python batch_rename.py 文件夹 --prefix 产品图 --dry-run` |
+
+### 1. csv_cleaner.py — 数据清洗
+
+去重、去空行、去首尾空格、日期格式统一、金额符号清洗，输出清洗后文件 + 处理日志（每项改了多少行）。支持 CSV 与 Excel(.xlsx)。→ [详细说明](csv-cleaner/README.md)
+
+### 2. weekly_report.py — 电商周报
+
+读销售 CSV，生成 Markdown 周报：实收营收、订单量、客单价、退款率、Top5 商品、周环比，一键出表。→ [详细说明](weekly-report/README.md)
+
+### 3. batch_rename.py — 批量重命名
+
+按「前缀+序号/日期」批量改名，带预览模式和一键撤销，绝不覆盖文件。→ [详细说明](batch-rename/README.md)
+
+## 环境要求
+
+- Python 3.8 或更高版本
+- csv_cleaner 清洗 Excel 时需要 openpyxl：`pip install openpyxl`（清洗 CSV 不需要）
+- 其余全部使用 Python 标准库，零依赖
+
+每个工具目录里都有 `test_*.py`，运行 `python -m unittest` 即可验证工具本身工作正常。
+
+## 关于 77工作室
+
+77工作室专注小而快的修复与自动化，交付含测试与根因说明，每一步都可复核：
+
+| 服务 | 价格带 | 说明 |
+|---|---|---|
+| Python/JS Bug修复 | 100 元起 | 先复现再修复，交付含测试与根因说明，小单 24-48 小时 |
+| Excel/CSV 数据清洗与报表 | 200 元起 | 清洗日志可复核，报表口径写清 |
+| 脚本自动化 | 300 元起 | 交付源码、使用说明与测试记录 |
+| 月度维护包 | 499 元/月 | 每月巡检报告 + 3 次小修复额度 |
+| 电商周报包 | 399 元/月 | 每周营收/退款率/爆品/环比自动出报 |
+
+- GitHub 作品集：https://github.com/bugfix77
+- 作品集仓库（可运行样品，全部带测试）：https://github.com/bugfix77/bugfix-portfolio
+
+接单原则：先给技术判断再报价，支持小单试单；不接代写作业、作弊工具、未授权爬取/破解类需求。客户代码与数据只用于该订单。
