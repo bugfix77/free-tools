@@ -20,6 +20,9 @@
 | [excel-merger](excel-merger/) | 多个Excel文件/工作表合并成一张表，列对不齐自动对齐 | `python excel_merger.py 1月.xlsx 2月.xlsx -o 合并.xlsx` |
 | [password-tools](password-tools/) | 生成强密码、批量出码、检测现有密码强弱 | `python password_tools.py gen -l 20 -n 5` |
 | [markdown-table](markdown-table/) | CSV/Excel与Markdown表格互转，贴文档不用手打竖线 | `python markdown_table.py to-md 销售.csv` |
+| [invoice-tools](invoice-tools/) | 一文件夹发票自动生成台账、按月汇总、批量改规范名 | `python invoice_tools.py scan 发票文件夹` |
+| [screenshot-tools](screenshot-tools/) | 截图批量去边框、拼长图、加水印 | `python screenshot_tools.py stitch 截图文件夹 -o 长图.png` |
+| [contact-tools](contact-tools/) | 通讯录去重合并、格式统一、导出手机 vCard | `python contact_tools.py 通讯录.csv` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
@@ -69,6 +72,18 @@
 
 CSV/Excel转Markdown表格（中文双宽对齐美化、自动转义），Markdown表格转回CSV（可指定提取第几个）。→ [详细说明](markdown-table/README.md)
 
+### 13. invoice_tools.py — 发票整理
+
+扫描发票文件夹，从文件名识别日期与金额生成台账 CSV，按月汇总张数与金额；可按「日期_金额_序号」批量重命名（先预览后执行，绝不覆盖）。→ [详细说明](invoice-tools/README.md)
+
+### 14. screenshot_tools.py — 截图整理
+
+批量裁剪（自动去纯色边框或指定区域）、多张截图纵向拼长图、批量加文字水印（四角/居中/斜向平铺）；原图永远不动。→ [详细说明](screenshot-tools/README.md)
+
+### 15. contact_tools.py — 通讯录整理
+
+按手机号/邮箱去重合并（格式不同也认得，空字段自动补全），手机号加区号、邮箱转小写，导出可导入手机的 vCard，附整理报告。→ [详细说明](contact-tools/README.md)
+
 ## 环境要求
 
 - Python 3.8 或更高版本
@@ -77,6 +92,7 @@ CSV/Excel转Markdown表格（中文双宽对齐美化、自动转义），Markdo
 - image_compress 需要 Pillow：`pip install Pillow`
 - qr_tools 生成零依赖；解析图片二维码需 `pip install opencv-python-headless`（或 pyzbar + Pillow）
 - excel_merger / markdown_table 读写 Excel 需 openpyxl（处理 CSV 不需要）；password_tools 纯标准库
+- screenshot_tools 需要 Pillow（同 image_compress）；invoice_tools / contact_tools 纯标准库
 - 其余全部使用 Python 标准库，零依赖
 
 每个工具目录里都有 `test_*.py`，运行 `python -m unittest` 即可验证工具本身工作正常。
