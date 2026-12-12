@@ -26,6 +26,9 @@
 | [video-tools](video-tools/) | 看视频时长/分辨率、提取音频、批量生成转码命令 | `python video_tools.py info 录像.mp4` |
 | [web-snapshot](web-snapshot/) | 保存网页快照（HTML+文本）、批量巡检网址状态 | `python web_snapshot.py check sample_urls.txt` |
 | [data-validator](data-validator/) | CSV 数据体检：空值/重复/坏格式/离群值 + 质量分 | `python data_validator.py 订单.csv --key 订单号` |
+| [audio-tools](audio-tools/) | 看音频时长/码率、批量转MP3、裁剪片段 | `python audio_tools.py info 录音.mp3` |
+| [report-builder](report-builder/) | CSV一键出报告：汇总/Top排行/趋势环比 | `python report_builder.py 销售数据.csv` |
+| [file-organizer](file-organizer/) | 文件夹按类型/年月自动归类，带预览与撤销 | `python file_organizer.py ./下载文件夹` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
@@ -99,6 +102,18 @@ CSV/Excel转Markdown表格（中文双宽对齐美化、自动转义），Markdo
 
 CSV 体检：空值率、重复行、主键重复、坏邮箱/坏日期/类型混杂定位到行号、数值离群点、范围校验，输出质量分报告。→ [详细说明](data-validator/README.md)
 
+### 19. audio_tools.py — 音频小工具
+
+查看时长/码率/采样率（ffprobe 优先，WAV/MP3 可零依赖降级解析）、批量生成转 MP3 命令、裁剪片段；默认只生成脚本先看再跑。→ [详细说明](audio-tools/README.md)
+
+### 20. report_builder.py — CSV 报告生成器
+
+CSV 一键生成 Markdown/HTML 报告：汇总统计、Top 排行（带占比）、按日/按周趋势环比；列自动识别，模板可配。→ [详细说明](report-builder/README.md)
+
+### 21. file_organizer.py — 文件整理工具
+
+按扩展名分类或按年月归类自动整理文件夹；默认预览不移动，加 --apply 执行，每次写撤销日志可一键恢复，绝不覆盖文件。→ [详细说明](file-organizer/README.md)
+
 ## 环境要求
 
 - Python 3.8 或更高版本
@@ -110,6 +125,8 @@ CSV 体检：空值率、重复行、主键重复、坏邮箱/坏日期/类型�
 - screenshot_tools 需要 Pillow（同 image_compress）；invoice_tools / contact_tools 纯标准库
 - video_tools 查看 MP4 信息零依赖；提取音频与转码需要 ffmpeg（ffprobe 随 ffmpeg 提供，可读全格式）
 - web_snapshot / data_validator 纯标准库
+- audio_tools 查看 WAV/MP3 信息零依赖；转码与裁剪需要 ffmpeg（同 video_tools）
+- report_builder / file_organizer 纯标准库
 - 其余全部使用 Python 标准库，零依赖
 
 每个工具目录里都有 `test_*.py`，运行 `python -m unittest` 即可验证工具本身工作正常。
