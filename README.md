@@ -2,7 +2,7 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 
-这三个工具免费开放使用，解决日常办公和电商运营里最常见的三件小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
+这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## 工具一览
 
@@ -11,6 +11,9 @@
 | [csv-cleaner](csv-cleaner/) | 表格数据脏：重复行、空行、日期乱、金额带符号 | `python csv_cleaner.py 文件.csv` |
 | [weekly-report](weekly-report/) | 每周手工算营收、退款率、爆品太费时 | `python weekly_report.py 销售数据.csv` |
 | [batch-rename](batch-rename/) | 一堆文件命名混乱，手动改到崩溃 | `python batch_rename.py 文件夹 --prefix 产品图 --dry-run` |
+| [pdf-tools](pdf-tools/) | PDF要合并、拆页、提取文字 | `python pdf_tools.py merge a.pdf b.pdf -o 合并.pdf` |
+| [image-compress](image-compress/) | 一堆图片太大，上传慢、占空间 | `python image_compress.py photos -q 75 --max-width 1600` |
+| [log-analyzer](log-analyzer/) | 日志太长，错误集中在哪看不出来 | `python log_analyzer.py app.log` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
@@ -24,10 +27,24 @@
 
 按「前缀+序号/日期」批量改名，带预览模式和一键撤销，绝不覆盖文件。→ [详细说明](batch-rename/README.md)
 
+### 4. pdf_tools.py — PDF合并/拆分/提取
+
+多个PDF合并、按页拆分（可指定页码）、提取文本到txt。优先用 pypdf，未安装时自动降级标准库引擎。→ [详细说明](pdf-tools/README.md)
+
+### 5. image_compress.py — 图片批量压缩
+
+整目录批量压缩，可设质量与最大宽度，输出压缩率报告；原图永远保留，压缩后变大的自动保留原图。→ [详细说明](image-compress/README.md)
+
+### 6. log_analyzer.py — 日志分析
+
+统计级别分布、Top错误排行（自动归一化聚合）、按小时流量与错误率，输出Markdown报告。→ [详细说明](log-analyzer/README.md)
+
 ## 环境要求
 
 - Python 3.8 或更高版本
 - csv_cleaner 清洗 Excel 时需要 openpyxl：`pip install openpyxl`（清洗 CSV 不需要）
+- pdf_tools 推荐 pypdf：`pip install pypdf`（不装也能用内置降级引擎）
+- image_compress 需要 Pillow：`pip install Pillow`
 - 其余全部使用 Python 标准库，零依赖
 
 每个工具目录里都有 `test_*.py`，运行 `python -m unittest` 即可验证工具本身工作正常。
