@@ -17,6 +17,9 @@
 | [qr-tools](qr-tools/) | 生成二维码、WiFi码、批量出码、解析图片二维码 | `python qr_tools.py gen "https://example.com" -o site.png` |
 | [text-dedupe](text-dedupe/) | 名单/地址列表重复行多，近似重复难清理 | `python text_dedupe.py 名单.txt --similar 0.9` |
 | [folder-sync](folder-sync/) | 文件夹增量备份，只复制变化的文件 | `python folder_sync.py ./docs ./backup --dry-run` |
+| [excel-merger](excel-merger/) | 多个Excel文件/工作表合并成一张表，列对不齐自动对齐 | `python excel_merger.py 1月.xlsx 2月.xlsx -o 合并.xlsx` |
+| [password-tools](password-tools/) | 生成强密码、批量出码、检测现有密码强弱 | `python password_tools.py gen -l 20 -n 5` |
+| [markdown-table](markdown-table/) | CSV/Excel与Markdown表格互转，贴文档不用手打竖线 | `python markdown_table.py to-md 销售.csv` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
@@ -54,6 +57,18 @@
 
 增量同步只复制变化文件（哈希确认不误判），冲突文件跳过并报告，可选镜像删除，带dry-run预览与同步日志。→ [详细说明](folder-sync/README.md)
 
+### 10. excel_merger.py — Excel多表合并
+
+多文件多工作表按列名对齐合并（列顺序不同、缺列多列都行），可选整行去重、来源追溯列，输出合并报告。→ [详细说明](excel-merger/README.md)
+
+### 11. password_tools.py — 密码生成与强度检测
+
+强密码生成（可调长度与字符集、批量、易读密码），强度检测给熵值与弱口令排查；纯本地运行不联网。→ [详细说明](password-tools/README.md)
+
+### 12. markdown_table.py — Markdown表格工具
+
+CSV/Excel转Markdown表格（中文双宽对齐美化、自动转义），Markdown表格转回CSV（可指定提取第几个）。→ [详细说明](markdown-table/README.md)
+
 ## 环境要求
 
 - Python 3.8 或更高版本
@@ -61,6 +76,7 @@
 - pdf_tools 推荐 pypdf：`pip install pypdf`（不装也能用内置降级引擎）
 - image_compress 需要 Pillow：`pip install Pillow`
 - qr_tools 生成零依赖；解析图片二维码需 `pip install opencv-python-headless`（或 pyzbar + Pillow）
+- excel_merger / markdown_table 读写 Excel 需 openpyxl（处理 CSV 不需要）；password_tools 纯标准库
 - 其余全部使用 Python 标准库，零依赖
 
 每个工具目录里都有 `test_*.py`，运行 `python -m unittest` 即可验证工具本身工作正常。
