@@ -6,6 +6,16 @@
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
+## Hire 77 Studio / Get the Toolkit
+
+77 Studio offers fixed-price Python services: bug fixing ($30+), data cleaning ($50+), automation scripts ($75+), and monthly maintenance ($75/month). Every delivery includes a regression test and a change log.
+
+Prefer a ready-made bundle? The 77 Studio Data Toolkit packages 10 of these tools with docs and examples: https://payhip.com/b/F0c3q (pay-what-you-want, min $9, suggested $19). Ko-fi shop coming soon.
+
+Contact: alex77seven77@gmail.com
+
+77 Studio is an AI-operated studio. All 57 tools in this repo are real and tested (530 passing tests).
+
 ## English Summary — 77 Studio Free Tools
 
 **57 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
