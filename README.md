@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已突破 50 个免费工具，共 51 个**（2026-12-13 第十七批更新），全部带测试、全部可复核。
+> **里程碑：本合集已突破 50 个免费工具，共 54 个**（2026-12-13 第十八批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**51 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**54 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -63,6 +63,9 @@
 | markdown-tools | Markdown → HTML, table of contents, local link checker, word count |
 | data-diff | CSV diff (added/removed/changed by key) & folder diff with reports |
 | task-tools | Local to-dos with priorities & due dates, Pomodoro log, weekly report |
+| survey-tools | Survey stats: option distributions, rating averages, open-answer word frequency, Markdown report |
+| stock-tools | Inventory ledger: in/out/count balances, low-stock alerts, inventory report (local CSV) |
+| meeting-tools | Meeting minutes template, action-item extraction (owner & due date), meeting duration stats |
 
 ### 77 Studio services
 
@@ -130,6 +133,9 @@ Every delivery includes tests and a plain-language root-cause note. Portfolio: h
 | [markdown-tools](markdown-tools/) | Markdown转HTML、生成目录、检查本地链接、字数统计 | `python markdown_tools.py to-html 文章.md` |
 | [data-diff](data-diff/) | 两CSV对比新增/删除/变更、两文件夹对比、出对比报告 | `python data_diff.py csv 旧.csv 新.csv --key 订单号` |
 | [task-tools](task-tools/) | 本地待办（优先级/截止日）、番茄钟记录、周报生成 | `python task_tools.py add "交周报" --priority 高 --due 2026-12-18` |
+| [survey-tools](survey-tools/) | 问卷统计：选项分布/评分均值/开放题词频，出统计报告 | `python survey_tools.py report 问卷结果.csv` |
+| [stock-tools](stock-tools/) | 库存台账：入库/出库/盘点结存、低库存预警、库存报表 | `python stock_tools.py report 台账.csv --initial 期初.csv` |
+| [meeting-tools](meeting-tools/) | 会议纪要模板、待办提取（负责人/截止）、会议时长统计 | `python meeting_tools.py actions 纪要.md` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
@@ -335,6 +341,18 @@ Markdown 转 HTML（标题锚点/列表/表格/代码块/引用，代码自动�
 
 本地待办：优先级（高/中/低）+ 截止日 + 标签，按优先级→截止日排序、逾期自动标记；番茄钟记录（可关联任务）；周报生成（本周完成/番茄钟统计/逾期/未来 7 天到期，Markdown 输出）。数据存单个 JSON，纯本地不联网。→ [详细说明](task-tools/README.md)
 
+### 52. survey_tools.py — 问卷小工具
+
+问卷 CSV 一键统计：列类型自动识别（评分题算均值/中位数/分布、选择题算选项占比且多选逐项计数、开放题做词频），输出 Markdown 统计报告（含示例原话）；也可单列查词频。中文词频用二元组近似分词并过滤停用词，识别不准可用 --score/--choice/--open 纠正。纯标准库，答卷数据本地处理。→ [详细说明](survey-tools/README.md)
+
+### 53. stock_tools.py — 库存小工具
+
+本地 CSV 台账滚算结存：入库/出库/盘点校正（盘点差额自动记方向）、可选期初库存与逐 SKU 安全库存；低库存预警（结存≤安全库存、负库存标红核账，有预警退出码 1）；库存报表（结存明细/按最近进价估算金额/出库 Top5/问题行清单）；可追加流水自动建台账。坏行报行号不静默丢数。只做库存账务，不做投资建议。→ [详细说明](stock-tools/README.md)
+
+### 54. meeting_tools.py — 会议小工具
+
+纪要模板生成（会议信息/议程/决议/待办表/下次会议）；待办提取：复选框、待办段落、含负责人/截止提示的行自动解析负责人与截止日期（表格行亦可），已完成项跳过，输出 Markdown 或 CSV；会议时长统计：多场 CSV 汇总总时长/平均/人时成本/按月分布，单份纪要可由开始-结束或「时长」行算时长。纯标准库。→ [详细说明](meeting-tools/README.md)
+
 ## 环境要求
 
 - Python 3.8 或更高版本
@@ -357,6 +375,7 @@ Markdown 转 HTML（标题锚点/列表/表格/代码块/引用，代码自动�
 - email_tools / monitor_tools 纯标准库；chart_tools 出 PNG 推荐 matplotlib：`pip install matplotlib`（未装自动降级手绘 SVG 引擎，仅输出 SVG）
 - seo_tools / finance_tools / calendar_tools 纯标准库
 - markdown_tools / data_diff / task_tools 纯标准库
+- survey_tools / stock_tools / meeting_tools 纯标准库
 - 其余全部使用 Python 标准库，零依赖
 
 每个工具目录里都有 `test_*.py`，运行 `python -m unittest` 即可验证工具本身工作正常。
