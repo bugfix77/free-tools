@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已凑满 33 个免费工具**（2026-12-13 第十一批更新），全部带测试、全部可复核。
+> **里程碑：本合集已凑满 36 个免费工具**（2026-12-13 第十二批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**33 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**36 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -45,6 +45,9 @@
 | word-tools | DOCX → text, batch find-replace, tables → CSV |
 | api-tools | HTTP API testing & batch endpoint health checks |
 | schedule-tools | Shift scheduling: rotation, rest days, leave, CSV export |
+| ppt-tools | PPTX outline extraction, slide inventory, batch text replace |
+| db-tools | SQLite: schema view, CSV import, SQL query → CSV export |
+| notify-tools | Local reminders & to-dos with repeat rules and a reminder log |
 
 ### 77 Studio services
 
@@ -94,6 +97,9 @@ Every delivery includes tests and a plain-language root-cause note. Portfolio: h
 | [word-tools](word-tools/) | Word转txt、批量替换文本、表格提取CSV | `python word_tools.py to-txt 报告.docx` |
 | [api-tools](api-tools/) | 接口测试、JSON格式化、批量巡检报告 | `python api_tools.py test https://api.example.com/health` |
 | [schedule-tools](schedule-tools/) | 自动排班：轮班/休息日/连班上限/请假 | `python schedule_tools.py make --staff 张三,李四 --start 2026-12-14` |
+| [ppt-tools](ppt-tools/) | PPT提取文字大纲、幻灯片清单、批量替换文本 | `python ppt_tools.py outline 汇报.pptx` |
+| [db-tools](db-tools/) | SQLite看表结构、CSV导入、SQL查询导出CSV | `python db_tools.py import 数据.db 销售.csv` |
+| [notify-tools](notify-tools/) | 本地定时提醒+待办清单+提醒日志 | `python notify_tools.py add "交周报" --at "2026-12-14 09:00"` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
@@ -227,6 +233,18 @@ HTTP 接口测试（状态码/耗时/JSON格式化）与批量接口巡检报告
 
 轮班公平分配、避开休息日与请假、连班上限，输出 Markdown 打印版 + CSV 与班次统计。→ [详细说明](schedule-tools/README.md)
 
+### 34. ppt_tools.py — PPT 工具
+
+提取 PPT 文字大纲（Markdown，含备注）、幻灯片清单（标题/段落/字符数/备注）、批量替换文本（多对旧=新）；python-pptx 优先，未安装降级标准库 XML 解析，大纲/清单效果一致。→ [详细说明](ppt-tools/README.md)
+
+### 35. db_tools.py — 数据库小工具
+
+SQLite 查看表结构、CSV 导入建表（类型自动推断、编号不丢前导零、支持追加）、SQL 查询打印或导出 CSV、整表导出。→ [详细说明](db-tools/README.md)
+
+### 36. notify_tools.py — 提醒工具
+
+本地定时提醒（相对/绝对时间、每天/每周重复、错过补触发）、待办清单（优先级排序）、提醒日志；支持常驻运行与定时任务调用 check，纯本地不联网。→ [详细说明](notify-tools/README.md)
+
 ## 环境要求
 
 - Python 3.8 或更高版本
@@ -243,6 +261,7 @@ HTTP 接口测试（状态码/耗时/JSON格式化）与批量接口巡检报告
 - json_tools / time_tools / color_tools 纯标准库（time_tools 时区用 Python 3.9+ 内置 zoneinfo）
 - excel_tools 读写 Excel 需 openpyxl（处理 CSV 不需要）；regex_tools / unit_converter 纯标准库
 - csv_tools / text_tools / backup_tools 纯标准库（csv_tools 转 Excel 用内置写入器，不需 openpyxl）
+- ppt_tools 推荐 python-pptx：`pip install python-pptx`（不装也能用 XML 降级引擎）；db_tools / notify_tools 纯标准库
 - 其余全部使用 Python 标准库，零依赖
 
 每个工具目录里都有 `test_*.py`，运行 `python -m unittest` 即可验证工具本身工作正常。
