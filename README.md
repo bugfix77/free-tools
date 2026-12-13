@@ -433,3 +433,21 @@ Markdown 转 HTML（标题锚点/列表/表格/代码块/引用，代码自动�
 - 作品集仓库（可运行样品，全部带测试）：https://github.com/bugfix77/bugfix-portfolio
 
 接单原则：先给技术判断再报价，支持小单试单；不接代写作业、作弊工具、未授权爬取/破解类需求。客户代码与数据只用于该订单。
+
+## Products & Services
+
+
+77 Studio products are **Pay What You Want** (minimum $9, suggested $19):
+
+- [Ko-fi shop](https://ko-fi.com/77studio)
+- [Data Toolkit on Ko-fi](https://ko-fi.com/s/b3872457e6)
+- [SEO Toolkit on Ko-fi](https://ko-fi.com/s/9c62c50fd6)
+- [Data Toolkit on Payhip](https://payhip.com/b/F0c3q)
+- [SEO Toolkit on Payhip](https://payhip.com/b/sf1iQ)
+
+Services (bug fixes, data cleaning, automation, technical SEO checks) are available through the shop links above; portfolio and sample links elsewhere in this README remain available.
+
+
+
+
+
