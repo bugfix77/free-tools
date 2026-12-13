@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已凑满 36 个免费工具**（2026-12-13 第十二批更新），全部带测试、全部可复核。
+> **里程碑：本合集已凑满 39 个免费工具**（2026-12-13 第十三批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**36 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**39 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -48,6 +48,9 @@
 | ppt-tools | PPTX outline extraction, slide inventory, batch text replace |
 | db-tools | SQLite: schema view, CSV import, SQL query → CSV export |
 | notify-tools | Local reminders & to-dos with repeat rules and a reminder log |
+| git-tools | Git status summary, commit stats by author/week, .gitignore generator |
+| zip-tools | Batch zip/unzip & archive listing, with path-traversal protection |
+| env-tools | Python/system info, package inventory, requirements.txt dependency check |
 
 ### 77 Studio services
 
@@ -100,6 +103,9 @@ Every delivery includes tests and a plain-language root-cause note. Portfolio: h
 | [ppt-tools](ppt-tools/) | PPT提取文字大纲、幻灯片清单、批量替换文本 | `python ppt_tools.py outline 汇报.pptx` |
 | [db-tools](db-tools/) | SQLite看表结构、CSV导入、SQL查询导出CSV | `python db_tools.py import 数据.db 销售.csv` |
 | [notify-tools](notify-tools/) | 本地定时提醒+待办清单+提醒日志 | `python notify_tools.py add "交周报" --at "2026-12-14 09:00"` |
+| [git-tools](git-tools/) | Git状态汇总/提交统计按作者按周/.gitignore生成 | `python git_tools.py status .` |
+| [zip-tools](zip-tools/) | 批量压缩解压/内容清单，防路径穿越 | `python zip_tools.py compress 文档文件夹` |
+| [env-tools](env-tools/) | Python版本/系统信息/已装包/依赖缺失检查 | `python env_tools.py check requirements.txt` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
@@ -245,6 +251,18 @@ SQLite 查看表结构、CSV 导入建表（类型自动推断、编号不丢前
 
 本地定时提醒（相对/绝对时间、每天/每周重复、错过补触发）、待办清单（优先级排序）、提醒日志；支持常驻运行与定时任务调用 check，纯本地不联网。→ [详细说明](notify-tools/README.md)
 
+### 37. git_tools.py — Git 小工具
+
+仓库状态一页汇总（当前分支、领先/落后远程、已暂存/已修改/未跟踪计数、最近 5 次提交）、提交日志统计（按作者排行带占比、按 ISO 周分组、可限最近 N 天）、.gitignore 生成（python/node/general/data 模板，已有文件默认不覆盖）。纯标准库调用系统 git，只读不改历史。→ [详细说明](git-tools/README.md)
+
+### 38. zip_tools.py — 压缩包工具
+
+批量压缩（多源、递归可选）、批量解压、内容清单（大小/压缩率/加密标记）；解压逐条校验路径，拦截「../」路径穿越条目防 zip slip；压缩解压默认绝不覆盖；加密包支持传统 ZipCrypto 解密并如实提示 AES 限制。→ [详细说明](zip-tools/README.md)
+
+### 39. env_tools.py — 环境检查工具
+
+Python 版本/解释器/pip 状态、系统信息汇总、已装包清单（可过滤）；读 requirements.txt 做依赖检查（缺失/版本不符逐条列出并给 pip 修复命令，有问题退出码 1 可做流水线门禁），纯标准库。→ [详细说明](env-tools/README.md)
+
 ## 环境要求
 
 - Python 3.8 或更高版本
@@ -262,6 +280,7 @@ SQLite 查看表结构、CSV 导入建表（类型自动推断、编号不丢前
 - excel_tools 读写 Excel 需 openpyxl（处理 CSV 不需要）；regex_tools / unit_converter 纯标准库
 - csv_tools / text_tools / backup_tools 纯标准库（csv_tools 转 Excel 用内置写入器，不需 openpyxl）
 - ppt_tools 推荐 python-pptx：`pip install python-pptx`（不装也能用 XML 降级引擎）；db_tools / notify_tools 纯标准库
+- git_tools 需要系统装有 git（调用 git 命令读仓库）；zip_tools / env_tools 纯标准库
 - 其余全部使用 Python 标准库，零依赖
 
 每个工具目录里都有 `test_*.py`，运行 `python -m unittest` 即可验证工具本身工作正常。
