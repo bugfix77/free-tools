@@ -2,9 +2,60 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已凑满 30 个免费工具**（2026-12-13 第十批更新），全部带测试、全部可复核。
+> **里程碑：本合集已凑满 33 个免费工具**（2026-12-13 第十一批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
+
+## English Summary — 77 Studio Free Tools
+
+**33 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+
+| Tool | What it does |
+|---|---|
+| csv-cleaner | Clean CSV/Excel: dedupe, trim, unify dates & amounts, with a change log |
+| weekly-report | E-commerce weekly report: revenue, refund rate, top products, week-over-week |
+| batch-rename | Batch rename files with preview and undo |
+| pdf-tools | Merge/split PDFs, extract text (pypdf with stdlib fallback) |
+| image-compress | Batch-compress images with a savings report |
+| log-analyzer | Log level stats, top errors, hourly error rate |
+| qr-tools | QR code generation (zero-dependency encoder) & decoding |
+| text-dedupe | Dedupe text lines, merge near-duplicates |
+| folder-sync | Incremental folder sync with hash checks & conflict report |
+| excel-merger | Merge Excel files/sheets aligned by column name |
+| password-tools | Strong password generation & strength check (local only) |
+| markdown-table | CSV/Excel ↔ Markdown tables |
+| invoice-tools | Invoice ledger from filenames, monthly summary, batch rename |
+| screenshot-tools | Trim borders, stitch long screenshots, watermark |
+| contact-tools | Contact dedupe/merge, vCard export |
+| video-tools | Video info, audio extraction, transcode commands |
+| web-snapshot | Page snapshots & batch URL health checks |
+| data-validator | CSV data quality check with a 0–100 score |
+| audio-tools | Audio info, batch MP3 conversion, trimming |
+| report-builder | CSV → Markdown/HTML report (summary, top-N, trends) |
+| file-organizer | Auto-organize folders by type/date, with undo |
+| json-tools | JSON format/minify, JSON↔CSV, path extraction |
+| time-tools | Timezone conversion, timestamps, workday math |
+| color-tools | HEX/RGB/HSL conversion, palettes, WCAG contrast |
+| excel-tools | Split Excel by sheet/column value, pivot summaries |
+| regex-tools | Regex testing, phone/email/ID validation, batch extraction |
+| unit-converter | Length/weight/temperature/currency conversion |
+| csv-tools | CSV merge/filter/sort/dedupe, export to Excel |
+| text-tools | Word count, Simplified↔Traditional, text diff |
+| backup-tools | Folder backup (full/incremental) with manifests & restore |
+| word-tools | DOCX → text, batch find-replace, tables → CSV |
+| api-tools | HTTP API testing & batch endpoint health checks |
+| schedule-tools | Shift scheduling: rotation, rest days, leave, CSV export |
+
+### 77 Studio services
+
+- **Bug fixing** — Python/JavaScript, from $30. Reproduce → fix → regression tests.
+- **Data cleaning & reports** — Excel/CSV, from $50.
+- **Automation scripts** — files, reports, APIs, from $75.
+- **Monthly maintenance** — scheduled checks + fixes.
+
+Every delivery includes tests and a plain-language root-cause note. Portfolio: https://github.com/bugfix77/bugfix-portfolio · Contact via GitHub: https://github.com/bugfix77
+
+---
 
 ## 工具一览
 
@@ -40,6 +91,9 @@
 | [csv-tools](csv-tools/) | CSV合并/筛选/排序/去重/转Excel，纯标准库 | `python csv_tools.py merge 1月.csv 2月.csv -o 合并.csv` |
 | [text-tools](text-tools/) | 字数统计/繁简转换/大小写/文本diff | `python text_tools.py count 文章.txt` |
 | [backup-tools](backup-tools/) | 文件夹打包/增量备份、清单、恢复校验 | `python backup_tools.py backup ./资料 -o ./backups` |
+| [word-tools](word-tools/) | Word转txt、批量替换文本、表格提取CSV | `python word_tools.py to-txt 报告.docx` |
+| [api-tools](api-tools/) | 接口测试、JSON格式化、批量巡检报告 | `python api_tools.py test https://api.example.com/health` |
+| [schedule-tools](schedule-tools/) | 自动排班：轮班/休息日/连班上限/请假 | `python schedule_tools.py make --staff 张三,李四 --start 2026-12-14` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
@@ -160,6 +214,18 @@ HEX/RGB/HSL 互转、五种配色方案生成（互补/类比/三角色/分裂�
 ### 30. backup_tools.py — 文件夹备份工具
 
 全量打包备份（zip+时间戳+SHA-256 清单）、增量备份（哈希对比只备变化文件、删除单独报告）、备份清单查看、恢复（冲突默认不覆盖）、完整性校验。→ [详细说明](backup-tools/README.md)
+
+### 31. word_tools.py — Word 文档工具
+
+docx 转纯文本、批量替换文本（段落+表格）、表格提取为 CSV；python-docx 优先、标准库降级。→ [详细说明](word-tools/README.md)
+
+### 32. api_tools.py — API 小工具
+
+HTTP 接口测试（状态码/耗时/JSON格式化）与批量接口巡检报告（慢接口单独列出），纯标准库。→ [详细说明](api-tools/README.md)
+
+### 33. schedule_tools.py — 排班工具
+
+轮班公平分配、避开休息日与请假、连班上限，输出 Markdown 打印版 + CSV 与班次统计。→ [详细说明](schedule-tools/README.md)
 
 ## 环境要求
 
