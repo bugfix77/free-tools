@@ -1,0 +1,9 @@
+# 任务管理工具示例命令（逐行复制执行，数据存 tasks.json）
+python task_tools.py add "交周报" --priority 高 --due 2026-12-18 --tag 工作
+python task_tools.py add "整理发票" --priority 中 --due 2026-12-20
+python task_tools.py add "学新工具" --priority 低
+python task_tools.py list
+python task_tools.py pomodoro --task 1 --minutes 25
+python task_tools.py done 1
+python task_tools.py weekly
+python task_tools.py weekly -o 周报.md
