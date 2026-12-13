@@ -1,0 +1,6 @@
+# 在任意 Git 仓库目录里执行（把 . 换成仓库路径也可以）
+
+python git_tools.py status .
+python git_tools.py log . --since-days 30 --top 5
+python git_tools.py gitignore . --kinds python,general
+python git_tools.py gitignore . --kinds node,data --force
