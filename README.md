@@ -8,7 +8,9 @@
 
 ## Hire 77 Studio / Get the Toolkit
 
-77 Studio offers fixed-price Python services: bug fixing ($30+), data cleaning ($50+), automation scripts ($75+), and monthly maintenance ($75/month). Every delivery includes a regression test and a change log.
+77 Studio offers fixed-price Python services: bug fixing ($49+), data cleaning ($79+), automation scripts ($99+), and monthly maintenance ($99/month). Every delivery includes a regression test and a change log.
+
+Overnight delivery for US/EU clients - order in your evening, wake up to tested results (EU window 15:00-19:00 CST, US window 20:00-23:00 CST).
 
 Prefer a ready-made bundle? The 77 Studio Data Toolkit packages 10 of these tools with docs and examples: https://payhip.com/b/F0c3q (pay-what-you-want, min $9, suggested $19). Ko-fi shop coming soon.
 
