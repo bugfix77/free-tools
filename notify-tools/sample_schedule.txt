@@ -1,0 +1,9 @@
+# 示例：复制下面命令逐条执行试试（把日期改成你自己的）
+python notify_tools.py add "交周报" --at "2026-12-14 09:00"
+python notify_tools.py add "喝水活动" --at "+30m" --repeat daily
+python notify_tools.py add "晨会" --at "09:00" --repeat weekly
+python notify_tools.py todo add "整理发票" --priority 高
+python notify_tools.py todo add "备份照片"
+python notify_tools.py list
+python notify_tools.py check
+python notify_tools.py log
