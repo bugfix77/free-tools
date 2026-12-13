@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已突破 50 个免费工具，共 54 个**（2026-12-13 第十八批更新），全部带测试、全部可复核。
+> **里程碑：本合集已突破 50 个免费工具，共 57 个**（2026-12-13 第十九批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**54 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**57 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -66,6 +66,9 @@
 | survey-tools | Survey stats: option distributions, rating averages, open-answer word frequency, Markdown report |
 | stock-tools | Inventory ledger: in/out/count balances, low-stock alerts, inventory report (local CSV) |
 | meeting-tools | Meeting minutes template, action-item extraction (owner & due date), meeting duration stats |
+| resume-tools | Resume check: JD keyword coverage & quantified-achievement hints, resume → Markdown, application tracker |
+| travel-tools | Day-by-day itinerary checklist, trip budget estimate by days/people, packing list by season |
+| study-tools | Flashcards from Q&A CSV, Ebbinghaus review schedule, study-time stats |
 
 ### 77 Studio services
 
@@ -136,6 +139,9 @@ Every delivery includes tests and a plain-language root-cause note. Portfolio: h
 | [survey-tools](survey-tools/) | 问卷统计：选项分布/评分均值/开放题词频，出统计报告 | `python survey_tools.py report 问卷结果.csv` |
 | [stock-tools](stock-tools/) | 库存台账：入库/出库/盘点结存、低库存预警、库存报表 | `python stock_tools.py report 台账.csv --initial 期初.csv` |
 | [meeting-tools](meeting-tools/) | 会议纪要模板、待办提取（负责人/截止）、会议时长统计 | `python meeting_tools.py actions 纪要.md` |
+| [resume-tools](resume-tools/) | 简历检查：JD关键词覆盖/量化成果提示、转Markdown、投递记录 | `python resume_tools.py check 简历.txt --jd 岗位.txt` |
+| [travel-tools](travel-tools/) | 逐日行程清单、按天数人数估预算、按季节打包清单 | `python travel_tools.py budget --days 3 --people 2` |
+| [study-tools](study-tools/) | 问答CSV生成复习卡、艾宾浩斯复习计划、学习时长统计 | `python study_tools.py cards 问答.csv` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
@@ -353,6 +359,18 @@ Markdown 转 HTML（标题锚点/列表/表格/代码块/引用，代码自动�
 
 纪要模板生成（会议信息/议程/决议/待办表/下次会议）；待办提取：复选框、待办段落、含负责人/截止提示的行自动解析负责人与截止日期（表格行亦可），已完成项跳过，输出 Markdown 或 CSV；会议时长统计：多场 CSV 汇总总时长/平均/人时成本/按月分布，单份纪要可由开始-结束或「时长」行算时长。纯标准库。→ [详细说明](meeting-tools/README.md)
 
+### 55. resume_tools.py — 简历小工具
+
+简历文本检查：对照岗位 JD 提取关键词算覆盖率与缺失词、统计带数字的成果行并提示可量化的描述、板块与联系方式完整性检查（`--strict` 覆盖率 <60% 退出码 1）；简历转 Markdown（首行标题、板块词作二级标题）；投递记录管理（记录/列表/回复率统计，本地 JSON）。只做检查提示，不代写、不编造经历。纯标准库。→ [详细说明](resume-tools/README.md)
+
+### 56. travel_tools.py — 旅行小工具
+
+逐日行程清单（出发前必办 + 上午/下午/晚上时段，休闲/紧凑两节奏，可带出发日期）；旅行预算估算：按天数与人数分档（经济/舒适/品质）算住宿（双人间）/餐饮/门票/市内交通/杂费预留，出总计与人均；打包清单模板：按季节切换衣物、内衣裤按天数计，海边/山地/商务有专项类。纯标准库，预算为估算参考。→ [详细说明](travel-tools/README.md)
+
+### 57. study_tools.py — 学习小工具
+
+闪卡生成：问答 CSV 转 Markdown 复习卡（答案折叠自测、可按种子打乱）；复习计划：艾宾浩斯间隔（默认 1/2/4/7/15/30 天，可自定义）生成逐日复习表，同日多主题合并；学习时长统计：总时长/按科目/按 ISO 周/连续学习天数，坏行跳过计数。纯标准库。→ [详细说明](study-tools/README.md)
+
 ## 环境要求
 
 - Python 3.8 或更高版本
@@ -376,6 +394,7 @@ Markdown 转 HTML（标题锚点/列表/表格/代码块/引用，代码自动�
 - seo_tools / finance_tools / calendar_tools 纯标准库
 - markdown_tools / data_diff / task_tools 纯标准库
 - survey_tools / stock_tools / meeting_tools 纯标准库
+- resume_tools / travel_tools / study_tools 纯标准库
 - 其余全部使用 Python 标准库，零依赖
 
 每个工具目录里都有 `test_*.py`，运行 `python -m unittest` 即可验证工具本身工作正常。
