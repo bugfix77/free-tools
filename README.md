@@ -12,7 +12,13 @@
 
 Overnight delivery for US/EU clients - order in your evening, wake up to tested results (EU window 15:00-19:00 CST, US window 20:00-23:00 CST).
 
-Prefer a ready-made bundle? The 77 Studio Data Toolkit packages 10 of these tools with docs and examples: https://payhip.com/b/F0c3q (pay-what-you-want, min $9, suggested $19). Ko-fi shop coming soon.
+Prefer a ready-made bundle? The 77 Studio Data Toolkit packages 10 of these tools with docs and examples: https://payhip.com/b/F0c3q (pay-what-you-want, min $9, suggested $19).
+
+- Data Toolkit on Ko-fi: https://ko-fi.com/s/b3872457e6 (pay-what-you-want from $9, suggested $19)
+- SEO & Site Audit Toolkit on Payhip: https://payhip.com/b/sf1iQ (pay-what-you-want from $9, suggested $19)
+- SEO & Site Audit Toolkit on Ko-fi: https://ko-fi.com/s/9c62c50fd6 (pay-what-you-want from $9, suggested $19)
+- Ko-fi shop: https://ko-fi.com/77studio
+
 
 Contact: alex77seven77@gmail.com
 
