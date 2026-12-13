@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已凑满 48 个免费工具**（2026-12-13 第十六批更新），全部带测试、全部可复核。
+> **里程碑：本合集已突破 50 个免费工具，共 51 个**（2026-12-13 第十七批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**48 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**51 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -60,6 +60,9 @@
 | seo-tools | Page title/meta/heading checks with a score, sitemap.xml generator, robots.txt checker |
 | finance-tools | Ledger summaries by month/category, budget vs actual, RMB amount-in-words conversion & invoice check |
 | calendar-tools | Schedule conflict check, ICS calendar file generator, anniversary countdowns |
+| markdown-tools | Markdown → HTML, table of contents, local link checker, word count |
+| data-diff | CSV diff (added/removed/changed by key) & folder diff with reports |
+| task-tools | Local to-dos with priorities & due dates, Pomodoro log, weekly report |
 
 ### 77 Studio services
 
@@ -124,6 +127,9 @@ Every delivery includes tests and a plain-language root-cause note. Portfolio: h
 | [seo-tools](seo-tools/) | 网页标题/描述/关键词检查打分、sitemap生成、robots.txt检查 | `python seo_tools.py check https://example.com` |
 | [finance-tools](finance-tools/) | 记账按月/分类汇总、预算对比、发票金额大小写转换校验 | `python finance_tools.py summary 记账.csv` |
 | [calendar-tools](calendar-tools/) | 日程冲突检查、ICS日历生成、纪念日倒计时 | `python calendar_tools.py conflicts 日程.csv` |
+| [markdown-tools](markdown-tools/) | Markdown转HTML、生成目录、检查本地链接、字数统计 | `python markdown_tools.py to-html 文章.md` |
+| [data-diff](data-diff/) | 两CSV对比新增/删除/变更、两文件夹对比、出对比报告 | `python data_diff.py csv 旧.csv 新.csv --key 订单号` |
+| [task-tools](task-tools/) | 本地待办（优先级/截止日）、番茄钟记录、周报生成 | `python task_tools.py add "交周报" --priority 高 --due 2026-12-18` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
@@ -317,6 +323,18 @@ CSV 生成折线/柱状/饼图：多系列、饼图同类自动求和带百分�
 
 日程时间冲突检查（重叠分钟数、冲突退出码 1）；日程 CSV 生成 ICS 日历文件（RFC 5545：全天事件次日结束、转义与折行、UID 稳定可去重）；纪念日倒计时批量（按临近排序、周年数、2 月 29 日非闰年按 2 月 28 日）。纯标准库。→ [详细说明](calendar-tools/README.md)
 
+### 49. markdown_tools.py — Markdown 工具
+
+Markdown 转 HTML（标题锚点/列表/表格/代码块/引用，代码自动转义）、目录生成 TOC（GitHub 风格锚点、重名标题自动编号）、本地链接检查（文件存在性 + 锚点对标题，坏链接退出码 1 可做发布门禁）、字数统计（中英文分开、阅读时长估算）。纯标准库。→ [详细说明](markdown-tools/README.md)
+
+### 50. data_diff.py — 数据对比工具
+
+两 CSV 对比：按 key 列对齐报新增/删除/变更行（变更逐字段 `旧值 → 新值`，key 重复直接报错），不带 key 按整行多重集对比；新增/删除列单独列出。两文件夹对比：递归按相对路径 + SHA-256 哈希判定新增/删除/变更（同大小不同内容也能发现）。输出 Markdown 对比报告，有差异退出码 1 可做流水线门禁。纯标准库。→ [详细说明](data-diff/README.md)
+
+### 51. task_tools.py — 任务管理工具
+
+本地待办：优先级（高/中/低）+ 截止日 + 标签，按优先级→截止日排序、逾期自动标记；番茄钟记录（可关联任务）；周报生成（本周完成/番茄钟统计/逾期/未来 7 天到期，Markdown 输出）。数据存单个 JSON，纯本地不联网。→ [详细说明](task-tools/README.md)
+
 ## 环境要求
 
 - Python 3.8 或更高版本
@@ -338,6 +356,7 @@ CSV 生成折线/柱状/饼图：多系列、饼图同类自动求和带百分�
 - log_tools 纯标准库；image_tools 需要 Pillow（同 image_compress）；text_extract 的 PDF 推荐 pypdf、docx/xlsx 优先 python-docx/openpyxl，未装自动降级标准库引擎
 - email_tools / monitor_tools 纯标准库；chart_tools 出 PNG 推荐 matplotlib：`pip install matplotlib`（未装自动降级手绘 SVG 引擎，仅输出 SVG）
 - seo_tools / finance_tools / calendar_tools 纯标准库
+- markdown_tools / data_diff / task_tools 纯标准库
 - 其余全部使用 Python 标准库，零依赖
 
 每个工具目录里都有 `test_*.py`，运行 `python -m unittest` 即可验证工具本身工作正常。
