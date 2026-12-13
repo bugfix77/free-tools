@@ -1,0 +1,4 @@
+# 示例命令（复制到终端执行）
+python travel_tools.py itinerary --destination 大理 --days 3 --start 2026-12-20 --style 休闲
+python travel_tools.py budget --days 3 --people 2 --tier 舒适 --transport 1600
+python travel_tools.py packing --season 冬 --days 3 --type 通用
