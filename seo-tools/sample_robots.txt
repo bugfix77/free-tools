@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /admin
+Disallow: /private/
+Allow: /private/public.html
+
+User-agent: Googlebot
+Disallow: /tmp
+
+Sitemap: https://example.com/sitemap.xml
