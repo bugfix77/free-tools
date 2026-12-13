@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已凑满 45 个免费工具**（2026-12-13 第十五批更新），全部带测试、全部可复核。
+> **里程碑：本合集已凑满 48 个免费工具**（2026-12-13 第十六批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**45 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**48 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -57,6 +57,9 @@
 | email-tools | Personalized email drafts from CSV, address validation, signature generator |
 | chart-tools | CSV → line/bar/pie charts (PNG/SVG, matplotlib with SVG fallback) |
 | monitor-tools | Website uptime & port checks, alert log, availability report |
+| seo-tools | Page title/meta/heading checks with a score, sitemap.xml generator, robots.txt checker |
+| finance-tools | Ledger summaries by month/category, budget vs actual, RMB amount-in-words conversion & invoice check |
+| calendar-tools | Schedule conflict check, ICS calendar file generator, anniversary countdowns |
 
 ### 77 Studio services
 
@@ -118,6 +121,9 @@ Every delivery includes tests and a plain-language root-cause note. Portfolio: h
 | [email-tools](email-tools/) | CSV批量生成个性化邮件草稿/邮箱格式校验/签名生成 | `python email_tools.py drafts --template 模板.txt --csv 名单.csv` |
 | [chart-tools](chart-tools/) | CSV生成折线/柱状/饼图，导出PNG/SVG | `python chart_tools.py line 销售.csv --x 月份 --y 销售额 -o 图.png` |
 | [monitor-tools](monitor-tools/) | 网站可用性监控/端口检查/告警日志/可用率报告 | `python monitor_tools.py check -f 网址清单.txt` |
+| [seo-tools](seo-tools/) | 网页标题/描述/关键词检查打分、sitemap生成、robots.txt检查 | `python seo_tools.py check https://example.com` |
+| [finance-tools](finance-tools/) | 记账按月/分类汇总、预算对比、发票金额大小写转换校验 | `python finance_tools.py summary 记账.csv` |
+| [calendar-tools](calendar-tools/) | 日程冲突检查、ICS日历生成、纪念日倒计时 | `python calendar_tools.py conflicts 日程.csv` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
@@ -299,6 +305,18 @@ CSV 生成折线/柱状/饼图：多系列、饼图同类自动求和带百分�
 
 网站可用性监控：单次巡检（状态码/响应时间/慢响应标记，有故障退出码1可做门禁）、循环监控（故障/恢复/变慢只在状态变化时写告警日志）、本地端口开放检查、由巡检记录生成可用率 Markdown 报告。纯标准库，只做常规检查，请监控自己的站点。→ [详细说明](monitor-tools/README.md)
 
+### 46. seo_tools.py — SEO 小工具
+
+网页标题/描述/关键词/H1/图片 alt/canonical/viewport 逐项检查并打分（严重问题退出码 1，可做发布门禁）；由网址清单生成 sitemap.xml（lastmod/changefreq/priority 可配）；robots.txt 检查（Sitemap 声明、规则概览、按最长匹配判断某路径对某爬虫是否允许抓取）。纯标准库，只查自有/公开页面常规信息。→ [详细说明](seo-tools/README.md)
+
+### 47. finance_tools.py — 财务小工具
+
+记账 CSV 按月/分类汇总（收入/支出/净额，坏行报行号不静默丢数）；月预算对比（使用率、超支退出码 1 可做提醒门禁）；人民币金额大小写转换（万/亿分段补零规范）与发票大小写双校验（正向生成 + 反向解析）。金额用 Decimal 计算不丢精度。→ [详细说明](finance-tools/README.md)
+
+### 48. calendar_tools.py — 日历工具
+
+日程时间冲突检查（重叠分钟数、冲突退出码 1）；日程 CSV 生成 ICS 日历文件（RFC 5545：全天事件次日结束、转义与折行、UID 稳定可去重）；纪念日倒计时批量（按临近排序、周年数、2 月 29 日非闰年按 2 月 28 日）。纯标准库。→ [详细说明](calendar-tools/README.md)
+
 ## 环境要求
 
 - Python 3.8 或更高版本
@@ -319,6 +337,7 @@ CSV 生成折线/柱状/饼图：多系列、饼图同类自动求和带百分�
 - git_tools 需要系统装有 git（调用 git 命令读仓库）；zip_tools / env_tools 纯标准库
 - log_tools 纯标准库；image_tools 需要 Pillow（同 image_compress）；text_extract 的 PDF 推荐 pypdf、docx/xlsx 优先 python-docx/openpyxl，未装自动降级标准库引擎
 - email_tools / monitor_tools 纯标准库；chart_tools 出 PNG 推荐 matplotlib：`pip install matplotlib`（未装自动降级手绘 SVG 引擎，仅输出 SVG）
+- seo_tools / finance_tools / calendar_tools 纯标准库
 - 其余全部使用 Python 标准库，零依赖
 
 每个工具目录里都有 `test_*.py`，运行 `python -m unittest` 即可验证工具本身工作正常。
