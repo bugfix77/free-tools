@@ -1,0 +1,5 @@
+# 示例依赖清单：把本文件改名为 requirements.txt 后运行
+# python env_tools.py check requirements.txt
+pip>=20.0
+setuptools
+definitely-not-a-real-package-77>=1.0
