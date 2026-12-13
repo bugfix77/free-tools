@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已凑满 39 个免费工具**（2026-12-13 第十三批更新），全部带测试、全部可复核。
+> **里程碑：本合集已凑满 42 个免费工具**（2026-12-13 第十四批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**39 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**42 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -51,6 +51,9 @@
 | git-tools | Git status summary, commit stats by author/week, .gitignore generator |
 | zip-tools | Batch zip/unzip & archive listing, with path-traversal protection |
 | env-tools | Python/system info, package inventory, requirements.txt dependency check |
+| log-tools | Merge logs by time, daily error trends, rotate old logs safely |
+| image-tools | Batch resize, JPG/PNG/WebP conversion, image info & EXIF |
+| text-extract | Extract text from PDF/Word/Excel in bulk, keyword search with locations |
 
 ### 77 Studio services
 
@@ -106,6 +109,9 @@ Every delivery includes tests and a plain-language root-cause note. Portfolio: h
 | [git-tools](git-tools/) | Git状态汇总/提交统计按作者按周/.gitignore生成 | `python git_tools.py status .` |
 | [zip-tools](zip-tools/) | 批量压缩解压/内容清单，防路径穿越 | `python zip_tools.py compress 文档文件夹` |
 | [env-tools](env-tools/) | Python版本/系统信息/已装包/依赖缺失检查 | `python env_tools.py check requirements.txt` |
+| [log-tools](log-tools/) | 多日志按时间合并/按天错误趋势/过期日志轮转清理 | `python log_tools.py trend app.log worker.log` |
+| [image-tools](image-tools/) | 批量改尺寸/JPG·PNG·WebP互转/图片信息与EXIF | `python image_tools.py resize photos --width 1200` |
+| [text-extract](text-extract/) | PDF/Word/Excel批量提取文本汇总/关键词定位到行 | `python text_extract.py extract 文档文件夹 -o 汇总.txt` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
@@ -263,6 +269,18 @@ SQLite 查看表结构、CSV 导入建表（类型自动推断、编号不丢前
 
 Python 版本/解释器/pip 状态、系统信息汇总、已装包清单（可过滤）；读 requirements.txt 做依赖检查（缺失/版本不符逐条列出并给 pip 修复命令，有问题退出码 1 可做流水线门禁），纯标准库。→ [详细说明](env-tools/README.md)
 
+### 40. log_tools.py — 日志进阶工具
+
+多日志文件按时间合并（带来源标记、无日期行不丢）、按天错误趋势表（总行数/错误数/错误率/各级别计数，Markdown 输出）、过期日志轮转清理（按修改天数筛选、默认预览、--apply 才删、只动匹配文件）。纯标准库，与 log-analyzer 的单文件分析互补。→ [详细说明](log-tools/README.md)
+
+### 41. image_tools.py — 图片进阶工具
+
+批量改尺寸（指定宽/高/缩放比例，等比装框或拉伸）、JPG/PNG/WebP 批量互转（质量可调、透明转 JPEG 自动铺白底）、图片信息查看（尺寸/大小/模式/EXIF 基础字段）；原图不动、同名自动加序号。与 image-compress 的压缩报告互补。→ [详细说明](image-tools/README.md)
+
+### 42. text_extract.py — 文本提取工具
+
+批量从 PDF/Word/Excel/文本提取文本汇总成一份（带文件名/字数/引擎头，单文件失败如实记录）；关键词搜索定位到文件与行号并附上下行上下文。PDF 优先 pypdf、未装降级标准库引擎，加密/扫描版明确报错提示。→ [详细说明](text-extract/README.md)
+
 ## 环境要求
 
 - Python 3.8 或更高版本
@@ -281,6 +299,7 @@ Python 版本/解释器/pip 状态、系统信息汇总、已装包清单（可�
 - csv_tools / text_tools / backup_tools 纯标准库（csv_tools 转 Excel 用内置写入器，不需 openpyxl）
 - ppt_tools 推荐 python-pptx：`pip install python-pptx`（不装也能用 XML 降级引擎）；db_tools / notify_tools 纯标准库
 - git_tools 需要系统装有 git（调用 git 命令读仓库）；zip_tools / env_tools 纯标准库
+- log_tools 纯标准库；image_tools 需要 Pillow（同 image_compress）；text_extract 的 PDF 推荐 pypdf、docx/xlsx 优先 python-docx/openpyxl，未装自动降级标准库引擎
 - 其余全部使用 Python 标准库，零依赖
 
 每个工具目录里都有 `test_*.py`，运行 `python -m unittest` 即可验证工具本身工作正常。
