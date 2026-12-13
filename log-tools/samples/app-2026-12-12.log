@@ -1,0 +1,7 @@
+2026-12-12 08:00:01 INFO service started on port 8080
+2026-12-12 08:12:44 INFO user login ok id=1024
+2026-12-12 09:03:10 WARNING slow query took 2.4s sql=select_orders
+2026-12-12 09:05:00 ERROR connection refused host=db-01
+2026-12-12 09:05:30 ERROR retry failed host=db-01
+2026-12-12 09:06:02 INFO fallback to db-02 ok
+2026-12-12 15:40:19 INFO daily report generated rows=1280

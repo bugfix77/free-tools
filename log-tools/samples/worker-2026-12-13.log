@@ -1,0 +1,6 @@
+2026-12-13 07:00:00 INFO worker started jobs=3
+2026-12-13 07:15:22 INFO job done id=501 cost=12s
+2026-12-13 08:02:41 ERROR timeout waiting for api.example.com
+2026-12-13 08:03:05 INFO retry ok id=502
+2026-12-13 11:20:00 WARNING disk usage 82%
+2026-12-13 11:21:00 INFO cleanup finished freed=1.2GB
