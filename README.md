@@ -32,6 +32,9 @@
 | [json-tools](json-tools/) | JSON格式化/压缩、与CSV互转、路径提取、校验定位 | `python json_tools.py format 数据.json` |
 | [time-tools](time-tools/) | 时区转换、时间戳互转、工作日计算、倒计时 | `python time_tools.py convert "2026-12-13 10:30" --to UTC` |
 | [color-tools](color-tools/) | HEX/RGB/HSL互转、配色方案、WCAG对比度检测 | `python color_tools.py palette "#2A7FFF"` |
+| [excel-tools](excel-tools/) | Excel拆表：按工作表拆文件、按列值拆表、透视汇总 | `python excel_tools.py pivot 订单.xlsx --group 城市 --value 金额` |
+| [regex-tools](regex-tools/) | 正则测试高亮、手机号/邮箱/身份证校验、批量提取 | `python regex_tools.py extract emails -f 留言.txt` |
+| [unit-converter](unit-converter/) | 长度/重量/温度/面积/数据/货币换算，中文单位直写 | `python unit_converter.py convert 5 km m` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
@@ -129,6 +132,18 @@ CSV 一键生成 Markdown/HTML 报告：汇总统计、Top 排行（带占比）
 
 HEX/RGB/HSL 互转、五种配色方案生成（互补/类比/三角色/分裂互补/单色）、WCAG 对比度检测与通过判定。→ [详细说明](color-tools/README.md)
 
+### 25. excel_tools.py — Excel 进阶工具
+
+与 excel_merger（合并）互补的拆分与汇总：每个工作表拆成一个文件、按列值拆表（空值归「未分类」、同名不覆盖）、透视汇总（分组求和/计数/平均/最大/最小，千分位与货币符号自动识别）。→ [详细说明](excel-tools/README.md)
+
+### 26. regex_tools.py — 正则工具
+
+测试正则并高亮全部匹配（位置+分组）；内置 10 条常用正则校验手机号/邮箱/网址/IPv4 等，身份证做校验位验算；从文本批量提取邮箱/网址/手机号/数字/IP 并去重。→ [详细说明](regex-tools/README.md)
+
+### 27. unit_converter.py — 单位换算工具
+
+长度/重量/面积/体积/数据大小/温度/货币七大类互转，中文单位直写（公里、斤、亩、美元、华氏度），市制单位齐全，GB 与 GiB 进制分清，支持批量换算文件；货币为静态参考汇率（注明日期）。→ [详细说明](unit-converter/README.md)
+
 ## 环境要求
 
 - Python 3.8 或更高版本
@@ -143,6 +158,7 @@ HEX/RGB/HSL 互转、五种配色方案生成（互补/类比/三角色/分裂�
 - audio_tools 查看 WAV/MP3 信息零依赖；转码与裁剪需要 ffmpeg（同 video_tools）
 - report_builder / file_organizer 纯标准库
 - json_tools / time_tools / color_tools 纯标准库（time_tools 时区用 Python 3.9+ 内置 zoneinfo）
+- excel_tools 读写 Excel 需 openpyxl（处理 CSV 不需要）；regex_tools / unit_converter 纯标准库
 - 其余全部使用 Python 标准库，零依赖
 
 每个工具目录里都有 `test_*.py`，运行 `python -m unittest` 即可验证工具本身工作正常。
