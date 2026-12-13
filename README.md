@@ -1,6 +1,8 @@
 # 77工作室 · 免费小工具合集
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
+>
+> **里程碑：本合集已凑满 30 个免费工具**（2026-12-13 第十批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
@@ -35,6 +37,9 @@
 | [excel-tools](excel-tools/) | Excel拆表：按工作表拆文件、按列值拆表、透视汇总 | `python excel_tools.py pivot 订单.xlsx --group 城市 --value 金额` |
 | [regex-tools](regex-tools/) | 正则测试高亮、手机号/邮箱/身份证校验、批量提取 | `python regex_tools.py extract emails -f 留言.txt` |
 | [unit-converter](unit-converter/) | 长度/重量/温度/面积/数据/货币换算，中文单位直写 | `python unit_converter.py convert 5 km m` |
+| [csv-tools](csv-tools/) | CSV合并/筛选/排序/去重/转Excel，纯标准库 | `python csv_tools.py merge 1月.csv 2月.csv -o 合并.csv` |
+| [text-tools](text-tools/) | 字数统计/繁简转换/大小写/文本diff | `python text_tools.py count 文章.txt` |
+| [backup-tools](backup-tools/) | 文件夹打包/增量备份、清单、恢复校验 | `python backup_tools.py backup ./资料 -o ./backups` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
@@ -144,6 +149,18 @@ HEX/RGB/HSL 互转、五种配色方案生成（互补/类比/三角色/分裂�
 
 长度/重量/面积/体积/数据大小/温度/货币七大类互转，中文单位直写（公里、斤、亩、美元、华氏度），市制单位齐全，GB 与 GiB 进制分清，支持批量换算文件；货币为静态参考汇率（注明日期）。→ [详细说明](unit-converter/README.md)
 
+### 28. csv_tools.py — CSV 进阶工具
+
+多文件按列名对齐合并（可选去重与来源列）、按列筛选（数值自动识别、多条件 AND）、数值/文本排序、整行或按列去重、转 Excel（内置写入器零依赖、编号不丢前导零）、快速体检（空值/数值统计）。→ [详细说明](csv-tools/README.md)
+
+### 29. text_tools.py — 文本工具
+
+字数统计（中文/英文/数字分开、行数段落数）、繁简转换（内置常用字映射，降级实现并如实说明覆盖范围）、大小写五种模式、文本 diff 对比（新增/删除行数与相似度）。→ [详细说明](text-tools/README.md)
+
+### 30. backup_tools.py — 文件夹备份工具
+
+全量打包备份（zip+时间戳+SHA-256 清单）、增量备份（哈希对比只备变化文件、删除单独报告）、备份清单查看、恢复（冲突默认不覆盖）、完整性校验。→ [详细说明](backup-tools/README.md)
+
 ## 环境要求
 
 - Python 3.8 或更高版本
@@ -159,6 +176,7 @@ HEX/RGB/HSL 互转、五种配色方案生成（互补/类比/三角色/分裂�
 - report_builder / file_organizer 纯标准库
 - json_tools / time_tools / color_tools 纯标准库（time_tools 时区用 Python 3.9+ 内置 zoneinfo）
 - excel_tools 读写 Excel 需 openpyxl（处理 CSV 不需要）；regex_tools / unit_converter 纯标准库
+- csv_tools / text_tools / backup_tools 纯标准库（csv_tools 转 Excel 用内置写入器，不需 openpyxl）
 - 其余全部使用 Python 标准库，零依赖
 
 每个工具目录里都有 `test_*.py`，运行 `python -m unittest` 即可验证工具本身工作正常。
