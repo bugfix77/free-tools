@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已凑满 42 个免费工具**（2026-12-13 第十四批更新），全部带测试、全部可复核。
+> **里程碑：本合集已凑满 45 个免费工具**（2026-12-13 第十五批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**42 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**45 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -54,6 +54,9 @@
 | log-tools | Merge logs by time, daily error trends, rotate old logs safely |
 | image-tools | Batch resize, JPG/PNG/WebP conversion, image info & EXIF |
 | text-extract | Extract text from PDF/Word/Excel in bulk, keyword search with locations |
+| email-tools | Personalized email drafts from CSV, address validation, signature generator |
+| chart-tools | CSV → line/bar/pie charts (PNG/SVG, matplotlib with SVG fallback) |
+| monitor-tools | Website uptime & port checks, alert log, availability report |
 
 ### 77 Studio services
 
@@ -112,6 +115,9 @@ Every delivery includes tests and a plain-language root-cause note. Portfolio: h
 | [log-tools](log-tools/) | 多日志按时间合并/按天错误趋势/过期日志轮转清理 | `python log_tools.py trend app.log worker.log` |
 | [image-tools](image-tools/) | 批量改尺寸/JPG·PNG·WebP互转/图片信息与EXIF | `python image_tools.py resize photos --width 1200` |
 | [text-extract](text-extract/) | PDF/Word/Excel批量提取文本汇总/关键词定位到行 | `python text_extract.py extract 文档文件夹 -o 汇总.txt` |
+| [email-tools](email-tools/) | CSV批量生成个性化邮件草稿/邮箱格式校验/签名生成 | `python email_tools.py drafts --template 模板.txt --csv 名单.csv` |
+| [chart-tools](chart-tools/) | CSV生成折线/柱状/饼图，导出PNG/SVG | `python chart_tools.py line 销售.csv --x 月份 --y 销售额 -o 图.png` |
+| [monitor-tools](monitor-tools/) | 网站可用性监控/端口检查/告警日志/可用率报告 | `python monitor_tools.py check -f 网址清单.txt` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
@@ -281,6 +287,18 @@ Python 版本/解释器/pip 状态、系统信息汇总、已装包清单（可�
 
 批量从 PDF/Word/Excel/文本提取文本汇总成一份（带文件名/字数/引擎头，单文件失败如实记录）；关键词搜索定位到文件与行号并附上下行上下文。PDF 优先 pypdf、未装降级标准库引擎，加密/扫描版明确报错提示。→ [详细说明](text-extract/README.md)
 
+### 43. email_tools.py — 邮件小工具
+
+模板 + 收件人 CSV 批量生成个性化邮件草稿（txt/eml，缺字段与坏邮箱逐行报原因、不静默生成）；邮箱格式批量校验（结构规则 + 常见拼写错误提示，只验格式不联网）；邮件签名生成（纯文本/HTML 双格式）。只生成草稿不发送，发送前人工确认。纯标准库。→ [详细说明](email-tools/README.md)
+
+### 44. chart_tools.py — 图表工具
+
+CSV 生成折线/柱状/饼图：多系列、饼图同类自动求和带百分比、数值容错解析（¥12,000 / 12.5% / 1.2万）；优先 matplotlib 出 PNG/SVG，未安装自动降级手绘 SVG 引擎（坐标轴/网格/刻度/图例齐全）；列名写错直接报错列可用列。→ [详细说明](chart-tools/README.md)
+
+### 45. monitor_tools.py — 监控工具
+
+网站可用性监控：单次巡检（状态码/响应时间/慢响应标记，有故障退出码1可做门禁）、循环监控（故障/恢复/变慢只在状态变化时写告警日志）、本地端口开放检查、由巡检记录生成可用率 Markdown 报告。纯标准库，只做常规检查，请监控自己的站点。→ [详细说明](monitor-tools/README.md)
+
 ## 环境要求
 
 - Python 3.8 或更高版本
@@ -300,6 +318,7 @@ Python 版本/解释器/pip 状态、系统信息汇总、已装包清单（可�
 - ppt_tools 推荐 python-pptx：`pip install python-pptx`（不装也能用 XML 降级引擎）；db_tools / notify_tools 纯标准库
 - git_tools 需要系统装有 git（调用 git 命令读仓库）；zip_tools / env_tools 纯标准库
 - log_tools 纯标准库；image_tools 需要 Pillow（同 image_compress）；text_extract 的 PDF 推荐 pypdf、docx/xlsx 优先 python-docx/openpyxl，未装自动降级标准库引擎
+- email_tools / monitor_tools 纯标准库；chart_tools 出 PNG 推荐 matplotlib：`pip install matplotlib`（未装自动降级手绘 SVG 引擎，仅输出 SVG）
 - 其余全部使用 Python 标准库，零依赖
 
 每个工具目录里都有 `test_*.py`，运行 `python -m unittest` 即可验证工具本身工作正常。
