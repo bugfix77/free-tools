@@ -1,0 +1,4 @@
+793.77
+{'premium_per_gram': 312.13, 'premium_pct': 39.21}
+{'parity_cost': 67087.0, 'bank_cost': 67296.0, 'extra_vs_parity': 209.0, 'spread_pct': 0.3115}
+{'saved_now': 2400.0, 'withdrawal_tax_on_principal': 360.0, 'net_saving': 2040.0}
