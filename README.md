@@ -2,7 +2,7 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已突破 50 个免费工具，共 57 个**（2026-12-13 第十九批更新），全部带测试、全部可复核。
+> **里程碑：本合集已突破 50 个免费工具，共 58 个**（2026-12-13 第十九批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
@@ -26,7 +26,7 @@ Contact: alex77seven77@gmail.com
 
 ## English Summary — 77 Studio Free Tools
 
-**57 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**58 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -87,10 +87,12 @@ Contact: alex77seven77@gmail.com
 | resume-tools | Resume check: JD keyword coverage & quantified-achievement hints, resume → Markdown, application tracker |
 | travel-tools | Day-by-day itinerary checklist, trip budget estimate by days/people, packing list by season |
 | study-tools | Flashcards from Q&A CSV, Ebbinghaus review schedule, study-time stats |
+| price-tools | Unit-price comparison (per 500g), discount rate & 满减 coupon math, offer ranking |
 
 ### 77 Studio services
 
 - **Bug fixing** — Python/JavaScript, from $30. Reproduce → fix → regression tests.
+- 
 - **Data cleaning & reports** — Excel/CSV, from $50.
 - **Automation scripts** — files, reports, APIs, from $75.
 - **Monthly maintenance** — scheduled checks + fixes.
@@ -451,3 +453,4 @@ Services (bug fixes, data cleaning, automation, technical SEO checks) are availa
 
 
 
+| price-tools | Unit-price comparison (per 500g), 
