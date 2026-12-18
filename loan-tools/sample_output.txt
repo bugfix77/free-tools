@@ -1,0 +1,4 @@
+compare 1000000 @3.6% 360m: {'equal_installment': {'monthly_payment': 4546.45, 'total_paid': 1636722.0, 'total_interest': 636722.0}, 'equal_principal': {'first_payment': 5777.78, 'last_payment': 2786.11, 'total_paid': 1541499.6, 'total_interest': 541499.6}, 'interest_saved_by_equal_principal': 95222.4, 'first_month_extra_for_equal_principal': 1231.33}
+prepay 100000 after 36m shorten: {'remaining_balance_before': 941303.13, 'new_monthly_payment': 4546.45, 'months_saved': 53, 'interest_saved': 143678.02}
+prepay 100000 after 36m reduce: {'remaining_balance_before': 941303.13, 'new_monthly_payment': 4063.46, 'months_saved': 0, 'interest_saved': 56488.76}
+rate cut 4.2->3.6: {'old_monthly_payment': 4890.17, 'new_monthly_payment': 4546.45, 'monthly_saving': 343.72, 'total_interest_saving': 123739.2}
