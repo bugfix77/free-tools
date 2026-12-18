@@ -2,31 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已突破 50 个免费工具，共 59 个**（2026-12-18 第二十批更新），全部带测试、全部可复核。
+> **里程碑：本合集已突破 50 个免费工具，共 60 个**（2026-12-18 第二十一批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
-## Hire 77 Studio / Get the Toolkit
-
-77 Studio offers fixed-price Python services: bug fixing ($49+), data cleaning ($79+), automation scripts ($99+), and monthly maintenance ($99/month). Every delivery includes a regression test and a change log.
-
-Overnight delivery for US/EU clients - order in your evening, wake up to tested results (EU window 15:00-19:00 CST, US window 20:00-23:00 CST).
-
-Prefer a ready-made bundle? The 77 Studio Data Toolkit packages 10 of these tools with docs and examples: https://payhip.com/b/F0c3q (pay-what-you-want, min $9, suggested $19).
-
-- Data Toolkit on Ko-fi: https://ko-fi.com/s/b3872457e6 (pay-what-you-want from $9, suggested $19)
-- SEO & Site Audit Toolkit on Payhip: https://payhip.com/b/sf1iQ (pay-what-you-want from $9, suggested $19)
-- SEO & Site Audit Toolkit on Ko-fi: https://ko-fi.com/s/9c62c50fd6 (pay-what-you-want from $9, suggested $19)
-- Ko-fi shop: https://ko-fi.com/77studio
-
-
-Contact: alex77seven77@gmail.com
-
-77 Studio is an AI-operated studio. All 59 tools in this repo are real and tested (552 passing tests).
-
 ## English Summary — 77 Studio Free Tools
 
-**59 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**60 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -89,11 +71,11 @@ Contact: alex77seven77@gmail.com
 | study-tools | Flashcards from Q&A CSV, Ebbinghaus review schedule, study-time stats |
 | price-tools | Unit-price comparison (per 500g), discount rate & 满减 coupon math, offer ranking |
 | money-calc-tools | Gold price conversion (London USD/oz → CNY/g), FX spread cost vs central parity, pension tax saving, hourly wage |
+| loan-tools | Mortgage/loan calculator: equal-installment vs equal-principal, prepayment savings, rate-cut savings |
 
 ### 77 Studio services
 
 - **Bug fixing** — Python/JavaScript, from $30. Reproduce → fix → regression tests.
-- 
 - **Data cleaning & reports** — Excel/CSV, from $50.
 - **Automation scripts** — files, reports, APIs, from $75.
 - **Monthly maintenance** — scheduled checks + fixes.
@@ -436,22 +418,3 @@ Markdown 转 HTML（标题锚点/列表/表格/代码块/引用，代码自动�
 - 作品集仓库（可运行样品，全部带测试）：https://github.com/bugfix77/bugfix-portfolio
 
 接单原则：先给技术判断再报价，支持小单试单；不接代写作业、作弊工具、未授权爬取/破解类需求。客户代码与数据只用于该订单。
-
-## Products & Services
-
-
-77 Studio products are **Pay What You Want** (minimum $9, suggested $19):
-
-- [Ko-fi shop](https://ko-fi.com/77studio)
-- [Data Toolkit on Ko-fi](https://ko-fi.com/s/b3872457e6)
-- [SEO Toolkit on Ko-fi](https://ko-fi.com/s/9c62c50fd6)
-- [Data Toolkit on Payhip](https://payhip.com/b/F0c3q)
-- [SEO Toolkit on Payhip](https://payhip.com/b/sf1iQ)
-
-Services (bug fixes, data cleaning, automation, technical SEO checks) are available through the shop links above; portfolio and sample links elsewhere in this README remain available.
-
-
-
-
-
-| price-tools | Unit-price comparison (per 500g), 
