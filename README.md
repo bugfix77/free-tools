@@ -8,7 +8,7 @@
 
 ## English Summary — 77 Studio Free Tools
 
-**60 free Python utilities, every one shipped with tests.** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**62 free Python utilities, every one shipped with tests (581 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -72,7 +72,8 @@
 | price-tools | Unit-price comparison (per 500g), discount rate & 满减 coupon math, offer ranking |
 | money-calc-tools | Gold price conversion (London USD/oz → CNY/g), FX spread cost vs central parity, pension tax saving, hourly wage |
 | loan-tools | Mortgage/loan calculator: equal-installment vs equal-principal, prepayment savings, rate-cut savings |
-| deposit-compare-tools | Term-deposit interest comparison across banks, hourly-wage change when hours & salary move together |
+| deposit-compare-tools | Term-deposit interest comparison across banks, hourly-wage change when hours & salary move together | 
+| fuel-cost-tools | Fuel-price adjustment math: yuan/tonne → yuan/litre, fill-now vs wait, monthly fuel cost, detour break-even |
 
 ### 77 Studio services
 
