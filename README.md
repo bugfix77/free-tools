@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> 里程碑：本仓库工具已扩充至 **共 64 个（2026-12-19 第二十三批更新）**，每个工具均有真实运行截图与测试覆盖。
+> 里程碑：本仓库工具已扩充至 **共 65 个（2026-12-19 第二十四批更新）**，每个工具均有真实运行截图与测试覆盖。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**64 free Python utilities, every one shipped with tests (614 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**65 free Python utilities, every one shipped with tests (627 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -76,6 +76,7 @@
 | fuel-cost-tools | Fuel-price adjustment math: yuan/tonne → yuan/litre, fill-now vs wait, monthly fuel cost, detour break-even |
 | electricity-cost-tools | Tiered electricity bills with breakdown, appliance running costs, peak/valley savings, EV vs fuel per 100 km, upgrade payback |
 | salary-tools | Net pay from gross: employee insurance, cumulative income-tax withholding, year-end bonus separate vs merged, effective hourly wage |
+| fx-convert-tools | FX conversion cost: parity vs bank sell rate, spread paid, 1% swing, split batches, 100-unit quotes |
 
 ### 77 Studio services
 
