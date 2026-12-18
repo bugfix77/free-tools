@@ -1,0 +1,18 @@
+salary_tools.py demo (rates: pension 8%, medical 2%, unemployment 0.5%, housing fund 7%)
+
+net_pay(gross=15000, insurance_base=15000, extra_deductions=1000, month_index=6)
+  insurance: pension 1200.00, medical 300.00, unemployment 75.00, housing_fund 1050.00 (total 2625.00)
+  taxable: 6375.00
+  tax withheld (month 6, cumulative method): 348.75
+  net pay: 12026.25
+
+monthly_withholding(month=4, monthly_taxable=10000) = 580.00  (bracket crossing month)
+cumulative_tax(100000) = 7480.00
+
+annual bonus 30000:
+  taxed separately: 900.00
+  merged into annual taxable 120000: +3600.00
+  cheaper: separate, saving 2700.00
+
+hourly_wage(12026.25) = 69.12 per hour (21.75 days x 8h)
+raise_break_even_months(500, 3000) = 6.0 months
