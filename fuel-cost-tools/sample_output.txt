@@ -1,0 +1,5 @@
+-0.244
+{'per_litre_change': -0.244, 'saving': 12.18}
+{'price_after': 7.256, 'cost_now': 375.0, 'cost_after': 362.8, 'saving_by_waiting': 12.2}
+{'litres': 96.0, 'cost': 720.0}
+{'saving_yuan': 15.0, 'detour_cost_per_km': 0.576, 'max_detour_km': 26.0}
