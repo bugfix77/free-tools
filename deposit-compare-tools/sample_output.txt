@@ -1,0 +1,2 @@
+{'principal': 100000, 'years': 3, 'interest_by_bank': {'1.75%': 5250.0, '1.60%': 4800.0}, 'best_bank': '1.75%', 'worst_bank': '1.60%', 'spread_yuan': 450.0}
+{'old_hourly': 34.62, 'new_hourly': 41.67, 'hourly_change_pct': 20.36, 'extra_half_days_per_year': 52.0}
