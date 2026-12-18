@@ -1,0 +1,7 @@
+FX Convert Tools sample (rates: 2026-12-18 parity USD/CNY 6.7060, bank sell 6.7256, JPY 4.1495/100)
+convert 10000 USD at parity: 67060.0 CNY
+convert 10000 USD at bank sell: 67256.0 CNY
+spread cost: 196.0 CNY
+1% swing: 670.6 CNY
+100000 JPY: 4149.5 CNY
+split 10000 into 3: [3333.33, 3333.33, 3333.34]
