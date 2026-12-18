@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已突破 50 个免费工具，共 60 个**（2026-12-18 第二十一批更新），全部带测试、全部可复核。
+> 里程碑：本仓库工具已扩充至 **共 63 个（2026-12-19 第二十二批更新）**，每个工具均有真实运行截图与测试覆盖。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**62 free Python utilities, every one shipped with tests (581 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**63 free Python utilities, every one shipped with tests (595 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -74,6 +74,7 @@
 | loan-tools | Mortgage/loan calculator: equal-installment vs equal-principal, prepayment savings, rate-cut savings |
 | deposit-compare-tools | Term-deposit interest comparison across banks, hourly-wage change when hours & salary move together | 
 | fuel-cost-tools | Fuel-price adjustment math: yuan/tonne → yuan/litre, fill-now vs wait, monthly fuel cost, detour break-even |
+| electricity-cost-tools | Tiered electricity bills with breakdown, appliance running costs, peak/valley savings, EV vs fuel per 100 km, upgrade payback |
 
 ### 77 Studio services
 
