@@ -8,7 +8,7 @@
 
 ## English Summary — 77 Studio Free Tools
 
-**63 free Python utilities, every one shipped with tests (595 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**64 free Python utilities, every one shipped with tests (614 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -75,6 +75,7 @@
 | deposit-compare-tools | Term-deposit interest comparison across banks, hourly-wage change when hours & salary move together | 
 | fuel-cost-tools | Fuel-price adjustment math: yuan/tonne → yuan/litre, fill-now vs wait, monthly fuel cost, detour break-even |
 | electricity-cost-tools | Tiered electricity bills with breakdown, appliance running costs, peak/valley savings, EV vs fuel per 100 km, upgrade payback |
+| salary-tools | Net pay from gross: employee insurance, cumulative income-tax withholding, year-end bonus separate vs merged, effective hourly wage |
 
 ### 77 Studio services
 
