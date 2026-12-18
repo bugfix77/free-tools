@@ -72,6 +72,7 @@
 | price-tools | Unit-price comparison (per 500g), discount rate & 满减 coupon math, offer ranking |
 | money-calc-tools | Gold price conversion (London USD/oz → CNY/g), FX spread cost vs central parity, pension tax saving, hourly wage |
 | loan-tools | Mortgage/loan calculator: equal-installment vs equal-principal, prepayment savings, rate-cut savings |
+| deposit-compare-tools | Term-deposit interest comparison across banks, hourly-wage change when hours & salary move together |
 
 ### 77 Studio services
 
