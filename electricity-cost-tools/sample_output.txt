@@ -1,0 +1,10 @@
+Electricity Cost Tools — sample output
+Example ladder tariff: first 240 kWh @0.55, 240-400 @0.60, above @0.85 (pass your local tariff in)
+Monthly usage 500 kWh -> bill 313.00 yuan
+  tier: 240 kWh x 0.55 = 132.00
+  tier: 160 kWh x 0.60 = 96.00
+  tier: 100 kWh x 0.85 = 85.00
+Air conditioner 1500W, 3h/day, 30 days @0.60 -> 135.0 kWh, 81.00 yuan/month
+Shift 100 kWh/month peak 0.90 -> valley 0.30 saves 60.00 yuan/month
+Per 100 km: EV 8.33 yuan vs fuel car 60.00 yuan, EV saves 51.67
+LED swap 100W->15W, 5h/day: saves 7.65 yuan/month, 76.5 yuan premium pays back in 10.0 months
