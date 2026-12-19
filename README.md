@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已突破 50 个免费工具，共 70 个**（2026-12-19 第二十七批更新），全部带测试、全部可复核。
+> **里程碑：本合集已突破 50 个免费工具，共 71 个**（2026-12-19 第二十八批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**70 free Python utilities, every one shipped with tests (691 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**71 free Python utilities, every one shipped with tests (705 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -155,7 +155,7 @@ Every delivery includes tests and a plain-language root-cause note. Portfolio: h
 | [rent-tools](rent-tools/) | 合租分账：房租按面积、水电按在住天数、结清转账最少笔 | `python rent_tools.py demo` |
 | [budget-tools](budget-tools/) | 家庭预算：50/30/20分配、应急金、订阅审计、储蓄目标月存 | `python budget_tools.py demo` |
 | [pension-tools](pension-tools/) | 养老金算账：个人账户/基础养老金、年限缺口补缴、替代率 | `python pension_tools.py` |
-
+| [tax-tools](tax-tools/) | 个税算账：七级累进、年终奖二选一、专项附加扣除、个人养老金节税 | `python tax_tools.py` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
