@@ -1,0 +1,5 @@
+{'needs': 6000.0, 'wants': 3600.0, 'savings': 2400.0, 'total': 12000.0}
+{'target': 36000.0, 'current': 10000.0, 'remaining': 26000.0, 'monthly_save': 2000.0, 'months_needed': 13}
+{'items': [{'name': '视频会员', 'monthly': 25.0, 'yearly': 300.0}, {'name': '云存储', 'monthly': 20.0, 'yearly': 240.0}, {'name': '音乐', 'monthly': 15.0, 'yearly': 180.0}], 'total_monthly': 60.0, 'total_yearly': 720.0, 'count': 3, 'cut_top_yearly_saving': 300.0}
+{'target': 100000.0, 'current': 10000.0, 'months': 24, 'monthly_needed': 3661.96, 'total_deposit': 87886.97, 'interest_earned': 2113.03}
+{'plan': {'needs': 6000.0, 'wants': 3600.0, 'savings': 2400.0, 'total': 12000.0}, 'actual': {'needs': 6500.0, 'wants': 3200.0, 'savings': 2300.0}, 'diff': {'needs': 500.0, 'wants': -400.0, 'savings': -100.0}, 'total_actual': 12000.0, 'unallocated': 0.0}
