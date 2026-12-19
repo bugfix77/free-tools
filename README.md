@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已突破 50 个免费工具，共 72 个**（2026-12-19 第二十九批更新），全部带测试、全部可复核。
+> **里程碑：本合集已突破 50 个免费工具，共 73 个**（2026-12-19 第三十批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**72 free Python utilities, every one shipped with tests (719 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**73 free Python utilities, every one shipped with tests (734 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -79,6 +79,7 @@
 | fx-convert-tools | FX conversion cost: parity vs bank sell rate, spread paid, 1% swing, split batches, 100-unit quotes |
 | deposit-calc-tools | Deposit math: term interest, rate-cut cost, term comparison, CD threshold gap, early-withdrawal loss, insurance-cap split |
 | medical-cost-tools | Medical insurance math: inpatient/outpatient reimbursement estimates, cross-region care comparison, commercial claim estimate |
+| housing-fund-tools | Housing provident fund math: monthly contributions, balance growth, loan-limit estimate, combined-loan interest savings |
 | gold-calc-tools | Gold math: USD/oz to CNY/gram, buy/sell spread cost, break-even rise, jewellery premium, karat recycling value, monthly gram plan |
 
 ### 77 Studio services
@@ -158,6 +159,7 @@ Every delivery includes tests and a plain-language root-cause note. Portfolio: h
 | [pension-tools](pension-tools/) | 养老金算账：个人账户/基础养老金、年限缺口补缴、替代率 | `python pension_tools.py` |
 | [tax-tools](tax-tools/) | 个税算账：七级累进、年终奖二选一、专项附加扣除、个人养老金节税 | `python tax_tools.py` |
 | [medical-cost-tools](medical-cost-tools/) | 医保算账：住院/门诊报销估算、异地就医对比、商业医疗险理赔 | `python medical_cost_tools.py` |
+| [housing-fund-tools](housing-fund-tools/) | 公积金算账：月缴存、余额积累、贷款额度、组合贷省息 | `python housing_fund_tools.py` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
