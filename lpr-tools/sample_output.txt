@@ -1,0 +1,4 @@
+monthly_payment(1000000, 0.035, 30) -> {'monthly_payment': 4490.45, 'months': 360, 'total_paid': 1616560.88, 'total_interest': 616560.88}
+lpr_change_impact(1000000, 0.035, -5, 30) -> {'new_rate': 0.0345, 'monthly_before': 4490.45, 'monthly_after': 4462.58, 'monthly_diff': -27.87, 'total_interest_before': 616560.88, 'total_interest_after': 606529.86, 'total_interest_diff': -10031.02}
+remaining_principal(1000000, 0.035, 30, 5) -> {'paid_months': 60, 'remaining_months': 300, 'monthly_payment': 4490.45, 'remaining_principal': 896970.73, 'principal_repaid': 103029.27}
+repricing_saving(900000, 0.035, 0.0345, 25) -> {'monthly_before': 4505.61, 'monthly_after': 4481.51, 'monthly_saved': 24.1, 'remaining_interest_before': 451683.64, 'remaining_interest_after': 444454.22, 'interest_saved': 7229.42}
