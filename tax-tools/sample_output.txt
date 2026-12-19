@@ -1,0 +1,11 @@
+salary_tax(240000, 30000, 36000)
+{'taxable_income': 114000.0, 'rate': 0.1, 'quick_deduction': 2520, 'tax': 8880.0, 'after_tax_income': 231120.0, 'effective_rate_percent': 3.7}
+
+bonus_tax_compare(240000, 50000, 30000, 36000)
+{'base_tax': 8880.0, 'bonus_rate': 0.1, 'separate_bonus_tax': 4790.0, 'separate_total_tax': 13670.0, 'merged_total_tax': 15880.0, 'better': 'separate', 'saving': 2210.0}
+
+special_deductions_monthly(children=1, elderly_parents=True, mortgage=True)
+{'items': {'children_education': 2000.0, 'elderly_support': 3000.0, 'mortgage_interest': 1000.0}, 'monthly_total': 6000.0, 'annual_total': 72000.0}
+
+pension_saving(12000, 0.20)
+{'contribution': 12000.0, 'deductible': 12000.0, 'marginal_rate': 0.2, 'saved_now': 2400.0, 'tax_on_withdrawal': 360.0, 'net_saving': 2040.0}
