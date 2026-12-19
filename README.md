@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> 里程碑：本仓库工具已扩充至 **共 65 个（2026-12-19 第二十四批更新）**，每个工具均有真实运行截图与测试覆盖。
+> **里程碑：本合集已突破 50 个免费工具，共 66 个**（2026-12-19 第二十五批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**65 free Python utilities, every one shipped with tests (627 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**66 free Python utilities, every one shipped with tests (640 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -72,11 +72,12 @@
 | price-tools | Unit-price comparison (per 500g), discount rate & 满减 coupon math, offer ranking |
 | money-calc-tools | Gold price conversion (London USD/oz → CNY/g), FX spread cost vs central parity, pension tax saving, hourly wage |
 | loan-tools | Mortgage/loan calculator: equal-installment vs equal-principal, prepayment savings, rate-cut savings |
-| deposit-compare-tools | Term-deposit interest comparison across banks, hourly-wage change when hours & salary move together | 
+| deposit-compare-tools | Term-deposit interest comparison across banks, hourly-wage change when hours & salary move together |
 | fuel-cost-tools | Fuel-price adjustment math: yuan/tonne → yuan/litre, fill-now vs wait, monthly fuel cost, detour break-even |
 | electricity-cost-tools | Tiered electricity bills with breakdown, appliance running costs, peak/valley savings, EV vs fuel per 100 km, upgrade payback |
 | salary-tools | Net pay from gross: employee insurance, cumulative income-tax withholding, year-end bonus separate vs merged, effective hourly wage |
 | fx-convert-tools | FX conversion cost: parity vs bank sell rate, spread paid, 1% swing, split batches, 100-unit quotes |
+| deposit-calc-tools | Deposit math: term interest, rate-cut cost, term comparison, CD threshold gap, early-withdrawal loss, insurance-cap split |
 
 ### 77 Studio services
 
