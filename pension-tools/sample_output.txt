@@ -1,0 +1,3 @@
+{'basic_monthly': 2400.0, 'personal_monthly': 1000.0, 'total_monthly': 3400.0, 'yearly': 40800.0}
+{'paid_years': 11.5, 'required_years': 15, 'gap_years': 3.5, 'gap_months': 42, 'back_pay_estimate': 42000.0, 'meets_minimum': False}
+{'monthly_pension': 3800.0, 'pre_retire_wage': 8000.0, 'rate_percent': 47.5}
