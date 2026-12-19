@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已突破 50 个免费工具，共 68**（2026-12-19 第二十六批更新），全部带测试、全部可复核。
+> **里程碑：本合集已突破 50 个免费工具，共 69 个**（2026-12-19 第二十七批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**68 free Python utilities, every one shipped with tests (664 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**69 free Python utilities, every one shipped with tests (678 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -153,6 +153,7 @@ Every delivery includes tests and a plain-language root-cause note. Portfolio: h
 | [travel-tools](travel-tools/) | 逐日行程清单、按天数人数估预算、按季节打包清单 | `python travel_tools.py budget --days 3 --people 2` |
 | [study-tools](study-tools/) | 问答CSV生成复习卡、艾宾浩斯复习计划、学习时长统计 | `python study_tools.py cards 问答.csv` |
 | [rent-tools](rent-tools/) | 合租分账：房租按面积、水电按在住天数、结清转账最少笔 | `python rent_tools.py demo` |
+| [budget-tools](budget-tools/) | 家庭预算：50/30/20分配、应急金、订阅审计、储蓄目标月存 | `python budget_tools.py demo` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
@@ -406,6 +407,7 @@ Markdown 转 HTML（标题锚点/列表/表格/代码块/引用，代码自动�
 - markdown_tools / data_diff / task_tools 纯标准库
 - survey_tools / stock_tools / meeting_tools 纯标准库
 - resume_tools / travel_tools / study_tools 纯标准库
+- rent_tools 纯标准库
 - 其余全部使用 Python 标准库，零依赖
 
 每个工具目录里都有 `test_*.py`，运行 `python -m unittest` 即可验证工具本身工作正常。
