@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已突破 50 个免费工具，共 67 个**（2026-12-19 第二十六批更新），全部带测试、全部可复核。
+> **里程碑：本合集已突破 50 个免费工具，共 68**（2026-12-19 第二十六批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**67 free Python utilities, every one shipped with tests (653 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**68 free Python utilities, every one shipped with tests (664 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -152,6 +152,7 @@ Every delivery includes tests and a plain-language root-cause note. Portfolio: h
 | [resume-tools](resume-tools/) | 简历检查：JD关键词覆盖/量化成果提示、转Markdown、投递记录 | `python resume_tools.py check 简历.txt --jd 岗位.txt` |
 | [travel-tools](travel-tools/) | 逐日行程清单、按天数人数估预算、按季节打包清单 | `python travel_tools.py budget --days 3 --people 2` |
 | [study-tools](study-tools/) | 问答CSV生成复习卡、艾宾浩斯复习计划、学习时长统计 | `python study_tools.py cards 问答.csv` |
+| [rent-tools](rent-tools/) | 合租分账：房租按面积、水电按在住天数、结清转账最少笔 | `python rent_tools.py demo` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
