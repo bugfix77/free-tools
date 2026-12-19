@@ -8,7 +8,7 @@
 
 ## English Summary — 77 Studio Free Tools
 
-**75 free Python utilities, every one shipped with tests (760 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**75 free Python utilities, every one shipped with tests (780 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -75,10 +75,10 @@
 | deposit-compare-tools | Term-deposit interest comparison across banks, hourly-wage change when hours & salary move together |
 | fuel-cost-tools | Fuel-price adjustment math: yuan/tonne → yuan/litre, fill-now vs wait, monthly fuel cost, detour break-even |
 | electricity-cost-tools | Tiered electricity bills with breakdown, appliance running costs, peak/valley savings, EV vs fuel per 100 km, upgrade payback |
+| water-gas-cost-tools | Tiered water bills incl. sewage/resource fees, gas ladder pricing, drip-leak waste, area heating & gas-boiler estimates, shower cost |
 | salary-tools | Net pay from gross: employee insurance, cumulative income-tax withholding, year-end bonus separate vs merged, effective hourly wage |
 | fx-convert-tools | FX conversion cost: parity vs bank sell rate, spread paid, 1% swing, split batches, 100-unit quotes |
 | deposit-calc-tools | Deposit math: term interest, rate-cut cost, term comparison, CD threshold gap, early-withdrawal loss, insurance-cap split |
-| deposit-tools | Deposit interest & ladder savings: term interest, early-withdrawal loss, ladder savings plans |
 | medical-cost-tools | Medical insurance math: inpatient/outpatient reimbursement estimates, cross-region care comparison, commercial claim estimate |
 | housing-fund-tools | Housing provident fund math: monthly contributions, balance growth, loan-limit estimate, combined-loan interest savings |
 | lpr-tools | LPR mortgage math: monthly payment, basis-point change impact, remaining principal, repricing savings |
@@ -161,9 +161,8 @@ Every delivery includes tests and a plain-language root-cause note. Portfolio: h
 | [pension-tools](pension-tools/) | 养老金算账：个人账户/基础养老金、年限缺口补缴、替代率 | `python pension_tools.py` |
 | [tax-tools](tax-tools/) | 个税算账：七级累进、年终奖二选一、专项附加扣除、个人养老金节税 | `python tax_tools.py` |
 | [medical-cost-tools](medical-cost-tools/) | 医保算账：住院/门诊报销估算、异地就医对比、商业医疗险理赔 | `python medical_cost_tools.py` |
-| [housing-fund-tools](housing-fund-tools/) | 公积金算账：月缴存、余额积累、贷款额度、组合贷省息 | `python housing_fund_tools.py` | 
+| [housing-fund-tools](housing-fund-tools/) | 公积金算账：月缴存、余额积累、贷款额度、组合贷省息 | `python housing_fund_tools.py` |
 | [lpr-tools](lpr-tools/) | LPR房贷算账：月供、基点变动影响、剩余本金、重定价节省 | `python lpr_tools.py` |
-|[deposit-tools](deposit-tools/)|存款利息与阶梯储蓄：定期利息、提前支取损失、阶梯存单规划|`python deposit_tools.py --help`|
 
 ### 1. csv_cleaner.py — 数据清洗
 
