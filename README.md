@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已突破 50 个免费工具，共 66 个**（2026-12-19 第二十五批更新），全部带测试、全部可复核。
+> **里程碑：本合集已突破 50 个免费工具，共 67 个**（2026-12-19 第二十六批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**66 free Python utilities, every one shipped with tests (640 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**67 free Python utilities, every one shipped with tests (653 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -78,6 +78,7 @@
 | salary-tools | Net pay from gross: employee insurance, cumulative income-tax withholding, year-end bonus separate vs merged, effective hourly wage |
 | fx-convert-tools | FX conversion cost: parity vs bank sell rate, spread paid, 1% swing, split batches, 100-unit quotes |
 | deposit-calc-tools | Deposit math: term interest, rate-cut cost, term comparison, CD threshold gap, early-withdrawal loss, insurance-cap split |
+| gold-calc-tools | Gold math: USD/oz to CNY/gram, buy/sell spread cost, break-even rise, jewellery premium, karat recycling value, monthly gram plan |
 
 ### 77 Studio services
 
