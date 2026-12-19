@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已突破 50 个免费工具，共 74 个**（2026-12-19 第三十批更新），全部带测试、全部可复核。
+> **里程碑：本合集已突破 50 个免费工具，共 75 个**（2026-12-20 第三十一批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**74 free Python utilities, every one shipped with tests (747 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**75 free Python utilities, every one shipped with tests (760 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -78,6 +78,7 @@
 | salary-tools | Net pay from gross: employee insurance, cumulative income-tax withholding, year-end bonus separate vs merged, effective hourly wage |
 | fx-convert-tools | FX conversion cost: parity vs bank sell rate, spread paid, 1% swing, split batches, 100-unit quotes |
 | deposit-calc-tools | Deposit math: term interest, rate-cut cost, term comparison, CD threshold gap, early-withdrawal loss, insurance-cap split |
+| deposit-tools | Deposit interest & ladder savings: term interest, early-withdrawal loss, ladder savings plans |
 | medical-cost-tools | Medical insurance math: inpatient/outpatient reimbursement estimates, cross-region care comparison, commercial claim estimate |
 | housing-fund-tools | Housing provident fund math: monthly contributions, balance growth, loan-limit estimate, combined-loan interest savings |
 | lpr-tools | LPR mortgage math: monthly payment, basis-point change impact, remaining principal, repricing savings |
@@ -162,6 +163,7 @@ Every delivery includes tests and a plain-language root-cause note. Portfolio: h
 | [medical-cost-tools](medical-cost-tools/) | 医保算账：住院/门诊报销估算、异地就医对比、商业医疗险理赔 | `python medical_cost_tools.py` |
 | [housing-fund-tools](housing-fund-tools/) | 公积金算账：月缴存、余额积累、贷款额度、组合贷省息 | `python housing_fund_tools.py` | 
 | [lpr-tools](lpr-tools/) | LPR房贷算账：月供、基点变动影响、剩余本金、重定价节省 | `python lpr_tools.py` |
+|[deposit-tools](deposit-tools/)|存款利息与阶梯储蓄：定期利息、提前支取损失、阶梯存单规划|`python deposit_tools.py --help`|
 
 ### 1. csv_cleaner.py — 数据清洗
 
