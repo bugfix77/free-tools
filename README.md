@@ -106,9 +106,17 @@
 
 Every delivery includes tests and a plain-language root-cause note. Portfolio: https://github.com/bugfix77/bugfix-portfolio · Contact via GitHub: https://github.com/bugfix77
 
+**Order / buy directly:**
+- Technical SEO audit ($30): https://www.seoclerks.com/technical-seo/2692925/audit-your-website-s-technical-health-and-fix-broken-links-and-sitemap-issues
+- SEO & Site Audit Toolkit (pay what you want, min $9): https://payhip.com/b/sf1iQ
+- Data Toolkit (pay what you want, min $9): https://payhip.com/b/F0c3q
+- Services on Contra: https://contra.com/seven_alex_y0hbvqcw
+
 ---
 
 ## 工具一览
+
+
 
 | 工具 | 解决什么问题 | 一句话用法 |
 |---|---|---|
