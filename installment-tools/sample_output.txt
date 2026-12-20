@@ -1,0 +1,4 @@
+{'payment_per_period': 893.33, 'total_fee': 720.0, 'total_paid': 10720.0, 'advertised_annual_rate': 0.072, 'monthly_irr': 0.010862, 'nominal_apr': 0.1303, 'effective_annual_rate': 0.1384}
+{'received': 9800, 'payment_per_period': 893.33, 'total_cost': 920, 'monthly_irr': 0.014082, 'nominal_apr': 0.169, 'effective_annual_rate': 0.1827}
+{'months': 62, 'years': 5.2, 'total_interest': 1725.91, 'total_paid': 11725.91, 'cleared': True}
+{'remaining_periods': 6, 'remaining_principal': 5000.0, 'remaining_fee_due': 360.0, 'settlement_amount': 5360.0, 'fee_saved_vs_schedule': 0.0}
