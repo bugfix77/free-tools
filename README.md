@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已突破 50 个免费工具，共 83 个**（2026-12-20 第三十九批更新），全部带测试、全部可复核。
+> **里程碑：本合集已突破 50 个免费工具，共 84 个**（2026-12-21 计数核对更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**83 free Python utilities, every one shipped with tests (928 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**84 free Python utilities, every one shipped with tests (928 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -91,6 +91,11 @@
 | gold-calc-tools | Gold math: USD/oz to CNY/gram, buy/sell spread cost, break-even rise, jewellery premium, karat recycling value, monthly gram plan |
 | phone-plan-tools | Mobile-plan cost math: overage bills, unused-data waste, plan comparison at real usage, family split, broadband bundle, switch break-even (parameters user-supplied) |
 | heating-cost-tools | Heating cost math: per-sqm season fee, empty-house discount, central vs gas boiler vs electric comparison, insulation retrofit payback (parameters user-supplied) |
+| budget-tools | Household budget: 50/30/20 split, emergency fund, subscription audit, savings-goal monthly amount |
+| deposit-tools | Deposit math: lump-sum interest, ladder saving, inflation-adjusted real return, early-withdrawal loss |
+| pension-tools | Pension estimates: personal account + basic pension, contribution-year gaps, replacement rate |
+| rent-tools | Shared-rent split: rent by area, utilities by days present, fewest settlement transfers |
+| tax-tools | China income tax: 7-bracket progressive tax, year-end bonus options, special deductions, pension tax saving |
 
 ### 77 Studio services
 
@@ -171,6 +176,26 @@ Every delivery includes tests and a plain-language root-cause note. Portfolio: h
 | [medical-cost-tools](medical-cost-tools/) | 医保算账：住院/门诊报销估算、异地就医对比、商业医疗险理赔 | `python medical_cost_tools.py` |
 | [housing-fund-tools](housing-fund-tools/) | 公积金算账：月缴存、余额积累、贷款额度、组合贷省息 | `python housing_fund_tools.py` |
 | [lpr-tools](lpr-tools/) | LPR房贷算账：月供、基点变动影响、剩余本金、重定价节省 | `python lpr_tools.py` |
+| [car-cost-tools](car-cost-tools/) | 油车电车全包成本对比、折旧、回本里程 | `python car_cost_tools.py` |
+| [deposit-calc-tools](deposit-calc-tools/) | 存款利息、降息损失、提前支取、存款保险拆分 | `python deposit_calc_tools.py` |
+| [deposit-compare-tools](deposit-compare-tools/) | 各银行定期利息对比 | `python deposit_compare_tools.py` |
+| [deposit-tools](deposit-tools/) | 整存整取、阶梯存法、通胀后实际收益、提前支取损失 | `python deposit_tools.py` |
+| [electricity-cost-tools](electricity-cost-tools/) | 阶梯电费、电器耗电、峰谷电省钱 | `python electricity_cost_tools.py` |
+| [fuel-cost-tools](fuel-cost-tools/) | 油价调整换算、加满还是等、月油费 | `python fuel_cost_tools.py` |
+| [fx-convert-tools](fx-convert-tools/) | 换汇价差成本、中间价对比 | `python fx_convert_tools.py` |
+| [gold-calc-tools](gold-calc-tools/) | 金价换算、买卖价差、首饰溢价、回收估值 | `python gold_calc_tools.py` |
+| [heating-cost-tools](heating-cost-tools/) | 集中供暖/壁挂炉/电暖成本对比、空置费 | `python heating_cost_tools.py` |
+| [installment-tools](installment-tools/) | 分期真实年化、最低还款陷阱、提前结清 | `python installment_tools.py` |
+| [loan-tools](loan-tools/) | 房贷等额本息/本金对比、提前还款省息 | `python loan_tools.py` |
+| [medical-insurance-tools](medical-insurance-tools/) | 医保报销测算：起付线/比例/封顶/大病二次报 | `python medical_insurance_tools.py` |
+| [money-calc-tools](money-calc-tools/) | 金价换算、换汇价差、养老金节税、时薪 | `python money_calc_tools.py` |
+| [phone-plan-tools](phone-plan-tools/) | 话费套餐超量/闲置、家庭套餐分摊、换套餐回本 | `python phone_plan_tools.py` |
+| [price-tools](price-tools/) | 单价对比、折扣与满减、报价排序 | `python price_tools.py` |
+| [property-fee-tools](property-fee-tools/) | 物业费、停车费、空置折扣、预缴优惠 | `python property_fee_tools.py` |
+| [renovation-cost-tools](renovation-cost-tools/) | 装修预算：面积×单价、增项预留、报价对比 | `python renovation_cost_tools.py` |
+| [salary-tools](salary-tools/) | 税前到手、累计预扣个税、年终奖二选一 | `python salary_tools.py` |
+| [social-security-tools](social-security-tools/) | 社保养老金估算、最低缴费年限、多缴一年价值 | `python social_security_tools.py` |
+| [water-gas-cost-tools](water-gas-cost-tools/) | 阶梯水费燃气费、滴水浪费、供暖测算 | `python water_gas_cost_tools.py` |
 
 ### 1. csv_cleaner.py — 数据清洗
 
