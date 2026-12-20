@@ -1,0 +1,7 @@
+99元/30GB 用38GB 超量5元/GB: {'base_fee': 99, 'over_gb': 8, 'overage_fee': 40, 'total': 139}
+139元月账单年化: 1668
+99元/30GB 只用15GB: {'unused_gb': 15, 'per_gb_rate': 3.3, 'wasted_value': 49.5, 'usage_pct': 50.0}
+38GB用量三套餐对比: {'ranked': [{'name': 'B套餐', 'monthly_total': 113, 'annual_total': 1356, 'over_gb': 18}, {'name': 'C套餐', 'monthly_total': 129.0, 'annual_total': 1548.0, 'over_gb': 0.0}, {'name': 'A套餐', 'monthly_total': 139, 'annual_total': 1668, 'over_gb': 8}], 'cheapest': 'B套餐', 'monthly_gap': 26, 'annual_gap': 312}
+199元家庭套餐4人分摊: {'members': 4, 'per_person_monthly': 49.75, 'per_person_annual': 597.0}
+手机99+宽带80 vs 捆绑149: {'separate_total': 179, 'bundle_fee': 149, 'monthly_saving': 30, 'annual_saving': 360}
+139换99 违约金200: {'monthly_saving': 40, 'annual_saving': 480, 'break_even_months': 5.0}
