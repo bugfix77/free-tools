@@ -1,0 +1,5 @@
+100sqm x 2.5 yuan/sqm/month, 12 months: 3000.0
+with parking 300/month: {'property_fee': 3000.0, 'parking': 3600, 'other': 0.0, 'total': 6600.0}
+vacant 6 months at 70%: {'full_fee': 1500.0, 'due': 1050.0, 'saved': 450.0}
+rate 2.5 -> 3.0: {'old_total': 3000.0, 'new_total': 3600.0, 'extra': 600.0, 'extra_per_month': 50.0}
+prepay 12 months at 5% off: {'pay_monthly_total': 3000.0, 'prepaid_total': 2850.0, 'saved': 150.0}
