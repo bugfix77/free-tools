@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已突破 50 个免费工具，共 79 个**（2026-12-20 第三十五批更新），全部带测试、全部可复核。
+> **里程碑：本合集已突破 50 个免费工具，共 80 个**（2026-12-20 第三十六批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**79 free Python utilities, every one shipped with tests (850 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**80 free Python utilities, every one shipped with tests (869 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -86,6 +86,7 @@
 | car-cost-tools | Car running cost: fuel vs EV per 100km/year, all-in cost per km, depreciation, break-even mileage |
 | social-security-tools | China pension estimates: minimum contribution years by retirement year, basic + personal-account pension, extra-year value, flexible-worker payback |
 | installment-tools | True APR of installment/consumer credit (IRR), minimum-payment trap, early-settlement cost |
+| property-fee-tools | Property-management fee math: area x rate, parking add-ons, vacancy discount, prepay saving, rate-rise impact, late fee (parameters user-supplied) |
 |  medical-insurance-tools | Medical insurance reimbursement math: deductible, ratio, cap, critical-illness secondary payout, plan comparison (parameters user-supplied) |
 
 ### 77 Studio services
@@ -442,4 +443,4 @@ Markdown 转 HTML（标题锚点/列表/表格/代码块/引用，代码自动�
 - GitHub 作品集：https://github.com/bugfix77
 - 作品集仓库（可运行样品，全部带测试）：https://github.com/bugfix77/bugfix-portfolio
 
-接单原则：先给技术判断再报价，支持小单试单；不接代写作业、作弊工具、未授权爬取/破解类需求。客户代码与数据只用于该订单。
+接单原则：先给技术判断再报价，支持小单试单；不接代写作业、作弊工具、未授权爬取/破解类需求。客户代码与数据只用于该订单
