@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已突破 50 个免费工具，共 81 个**（2026-12-20 第三十七批更新），全部带测试、全部可复核。
+> **里程碑：本合集已突破 50 个免费工具，共 82 个**（2026-12-20 第三十八批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**81 free Python utilities, every one shipped with tests (894 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**82 free Python utilities, every one shipped with tests (908 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -75,6 +75,12 @@
 | deposit-compare-tools | Term-deposit interest comparison across banks, hourly-wage change when hours & salary move together |
 | fuel-cost-tools | Fuel-price adjustment math: yuan/tonne → yuan/litre, fill-now vs wait, monthly fuel cost, detour break-even |
 | electricity-cost-tools | Tiered electricity bills with breakdown, appliance running costs, peak/valley savings, EV vs fuel per 100 km, upgrade payback |
+| car-cost-tools | Car running cost: fuel vs EV per 100km/year, all-in cost per km, depreciation, break-even mileage |
+| social-security-tools | China pension estimates: minimum contribution years by retirement year, basic + personal-account pension, extra-year value, flexible-worker payback |
+| installment-tools | True APR of installment/consumer credit (IRR), minimum-payment trap, early-settlement cost |
+| renovation-cost-tools | Renovation budget math: area x rate, itemised shares, material/labor split, overrun buffer, quote comparison, stage payments (parameters user-supplied) |
+| property-fee-tools | Property-management fee math: area x rate, parking add-ons, vacancy discount, prepay saving, rate-rise impact, late fee (parameters user-supplied) |
+| medical-insurance-tools | Medical insurance reimbursement math: deductible, ratio, cap, critical-illness secondary payout, plan comparison (parameters user-supplied) |
 | water-gas-cost-tools | Tiered water bills incl. sewage/resource fees, gas ladder pricing, drip-leak waste, area heating & gas-boiler estimates, shower cost |
 | salary-tools | Net pay from gross: employee insurance, cumulative income-tax withholding, year-end bonus separate vs merged, effective hourly wage |
 | fx-convert-tools | FX conversion cost: parity vs bank sell rate, spread paid, 1% swing, split batches, 100-unit quotes |
@@ -82,19 +88,12 @@
 | medical-cost-tools | Medical insurance math: inpatient/outpatient reimbursement estimates, cross-region care comparison, commercial claim estimate |
 | housing-fund-tools | Housing provident fund math: monthly contributions, balance growth, loan-limit estimate, combined-loan interest savings |
 | lpr-tools | LPR mortgage math: monthly payment, basis-point change impact, remaining principal, repricing savings |
-| gold-calc-tools | Gold math: USD/oz to CNY/gram, buy/sell spread cost, break-even rise, jewellery premium, karat recycling value, monthly gram plan | |
-| car-cost-tools | Car running cost: fuel vs EV per 100km/year, all-in cost per km, depreciation, break-even mileage |
-| social-security-tools | China pension estimates: minimum contribution years by retirement year, basic + personal-account pension, extra-year value, flexible-worker payback |
-| installment-tools | True APR of installment/consumer credit (IRR), minimum-payment trap, early-settlement cost |
-| renovation-cost-tools | Renovation budget math: area x rate, itemised shares, material/labor split, overrun buffer, quote comparison, stage payments (parameters user-supplied) |
-| property-fee-tools | Property-management fee math: area x rate, parking add-ons, vacancy discount, prepay saving, rate-rise impact, late fee (parameters user-supplied) |
-|  medical-insurance-tools | Medical insurance reimbursement math: deductible, ratio, cap, critical-illness secondary payout, plan comparison (parameters user-supplied) |
+| gold-calc-tools | Gold math: USD/oz to CNY/gram, buy/sell spread cost, break-even rise, jewellery premium, karat recycling value, monthly gram plan |
+| phone-plan-tools | Mobile-plan cost math: overage bills, unused-data waste, plan comparison at real usage, family split, broadband bundle, switch break-even (parameters user-supplied) |
 
 ### 77 Studio services
 
 - **Bug fixing** — Python/JavaScript, from $30. Reproduce → fix → regression tests.
-- 
-- 
 - **Data cleaning & reports** — Excel/CSV, from $50.
 - **Automation scripts** — files, reports, APIs, from $75.
 - **Monthly maintenance** — scheduled checks + fixes.
@@ -444,4 +443,4 @@ Markdown 转 HTML（标题锚点/列表/表格/代码块/引用，代码自动�
 - GitHub 作品集：https://github.com/bugfix77
 - 作品集仓库（可运行样品，全部带测试）：https://github.com/bugfix77/bugfix-portfolio
 
-接单原则：先给技术判断再报价，支持小单试单；不接代写作业、作弊工具、未授权爬取/破解类需求。客户代码与数据只用于该订单
+接单原则：先给技术判断再报价，支持小单试单；不接代写作业、作弊工具、未授权爬取/破解类需求。客户代码与数据只用于该订单。
