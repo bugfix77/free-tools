@@ -1,0 +1,8 @@
+100㎡×1500元/㎡ = 150000
+{'total': 150000, 'shares_pct': {'水电': 12.0, '泥瓦': 21.33, '木工': 16.67, '油漆': 10.0, '主材': 40.0}, 'biggest_item': '主材', 'biggest_amount': 60000}
+{'material': 90000.0, 'labor': 60000.0}
+{'base': 150000, 'buffer': 15000.0, 'budget': 165000.0}
+{'extra': 22500, 'overrun_pct': 15.0}
+{'ranked': [{'name': 'B公司', 'total': 150000, 'per_sqm': 1500.0}, {'name': 'C公司', 'total': 158000, 'per_sqm': 1580.0}, {'name': 'A公司', 'total': 165000, 'per_sqm': 1650.0}], 'cheapest': 'B公司', 'gap_cheapest_to_priciest': 15000}
+[45000.0, 45000.0, 52500.0, 7500.0]
+All 25 tests passed.
