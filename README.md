@@ -2,13 +2,13 @@
 
 > 小而可验证的工具：先复现，再修复，用测试证明。每个工具都带测试，下载就能跑。
 >
-> **里程碑：本合集已突破 50 个免费工具，共 76 个**（2026-12-20 第三十一批更新），全部带测试、全部可复核。
+> **里程碑：本合集已突破 50 个免费工具，共 77 个**（2026-12-20 第三十三批更新），全部带测试、全部可复核。
 
 这些工具免费开放使用，解决日常办公和电商运营里最常见的小事。觉得好用，欢迎把 77工作室 介绍给有需要的朋友；需要定制功能，文末有服务入口。
 
 ## English Summary — 77 Studio Free Tools
 
-**76 free Python utilities, every one shipped with tests (793 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
+**77 free Python utilities, every one shipped with tests (810 tests, all passing).** Small, verifiable tools for data, files, text, images, and automation: *Fixed · Tested · Explained.*
 
 | Tool | What it does |
 |---|---|
@@ -84,10 +84,12 @@
 | lpr-tools | LPR mortgage math: monthly payment, basis-point change impact, remaining principal, repricing savings |
 | gold-calc-tools | Gold math: USD/oz to CNY/gram, buy/sell spread cost, break-even rise, jewellery premium, karat recycling value, monthly gram plan | |
 | car-cost-tools | Car running cost: fuel vs EV per 100km/year, all-in cost per km, depreciation, break-even mileage |
+| social-security-tools | China pension estimates: minimum contribution years by retirement year, basic + personal-account pension, extra-year value, flexible-worker payback |
 
 ### 77 Studio services
 
 - **Bug fixing** — Python/JavaScript, from $30. Reproduce → fix → regression tests.
+- 
 - **Data cleaning & reports** — Excel/CSV, from $50.
 - **Automation scripts** — files, reports, APIs, from $75.
 - **Monthly maintenance** — scheduled checks + fixes.
